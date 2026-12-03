@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-11-28T05:10:22.877329+00:00",
+  "generated_at": "2026-12-03T05:14:28.643087+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1266,
+    "listed_datasets": 1254,
     "with_schema": 419,
-    "without_schema": 847,
+    "without_schema": 835,
     "schemas_total": 420,
     "unlisted_schemas": 1
   },
@@ -855,28 +855,6 @@
       "slug": "teke-laali-tts-dataset-7e5379fe",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmj8g2kw902fwmb07hub8puq8",
       "lastmod": "2026-05-11T08:27:15.625Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmj8mjbas02lmmk07glipgg79",
-      "has_schema": false,
-      "listed": true,
-      "name": "AI on the Frontline: Evaluating Large Language Models in Real-World Conflict Resolution",
-      "slug": "ai-on-the-frontline-evaluating-large-lan-b3891396",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmj8mjbas02lmmk07glipgg79",
-      "lastmod": "2026-10-22T08:41:28.001Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmj8mkwot02ltmb07a8pyg3ne",
-      "has_schema": false,
-      "listed": true,
-      "name": "Improving AI Conflict Resolution Capacities: A Prompts-Based Evaluation",
-      "slug": "improving-ai-conflict-resolution-capacit-ec1c087e",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmj8mkwot02ltmb07a8pyg3ne",
-      "lastmod": "2026-11-03T11:41:20.500Z",
       "schema_path": null,
       "schema_url": null
     },
@@ -4592,9 +4570,9 @@
       "has_schema": false,
       "listed": true,
       "name": "Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial)",
-      "slug": "brazilian-sign-language-libras-healthcar-d400cf18",
+      "slug": "brazilian-sign-language-libras-healthcar-b2def484",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry",
-      "lastmod": "2026-08-17T15:33:06.531Z",
+      "lastmod": "2026-12-02T11:58:39.953Z",
       "schema_path": null,
       "schema_url": null
     },
@@ -5798,17 +5776,6 @@
       "schema_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmrdfk4ao007po1070z5f4kem/schema.yaml"
     },
     {
-      "id": "cmrftle0s01fsnv0755jw602i",
-      "has_schema": false,
-      "listed": true,
-      "name": "Brazilian Sign Language (Libras) Healthcare Corpus",
-      "slug": "brazilian-sign-language-libras-healthcar-57006fe4",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmrftle0s01fsnv0755jw602i",
-      "lastmod": "2026-11-24T13:29:32.798Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
       "id": "cmrkqy18t006imm074waw5jbg",
       "has_schema": false,
       "listed": true,
@@ -6755,17 +6722,6 @@
       "schema_url": null
     },
     {
-      "id": "cmrxokivf009bl4076o9i6wx0",
-      "has_schema": false,
-      "listed": true,
-      "name": "African Actions Annotated Videos for AI (Health Domain)",
-      "slug": "african-actions-annotated-videos-for-ai-747ab3d0",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmrxokivf009bl4076o9i6wx0",
-      "lastmod": "2026-10-27T21:23:44.090Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
       "id": "cmrxrbueb00bll407nsqplz8t",
       "has_schema": false,
       "listed": true,
@@ -7129,17 +7085,6 @@
       "schema_url": null
     },
     {
-      "id": "cmt09mjq0005xl107yuqi873h",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Khowar Multimodal Dataset 🚧",
-      "slug": "khowar-multimodal-dataset-e5e3ecf7",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmt09mjq0005xl107yuqi873h",
-      "lastmod": "2026-08-20T18:06:29.023Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
       "id": "cmt6ft8jp02vanz075sg7xm0m",
       "has_schema": false,
       "listed": true,
@@ -7228,17 +7173,6 @@
       "schema_url": null
     },
     {
-      "id": "cmtbjawbq00vumf07sccmkkyh",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Northern Pashto Multimodal Dataset 🚧",
-      "slug": "northern-pashto-multimodal-dataset-cce87733",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmtbjawbq00vumf07sccmkkyh",
-      "lastmod": "2026-08-28T23:15:46.744Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
       "id": "cmtbjkm6400vbnr075arsqkst",
       "has_schema": false,
       "listed": true,
@@ -7257,28 +7191,6 @@
       "slug": "lumajang-dialect-javanese-parallel-corpu-161efe27",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmtbjsbum00vmnr0701e5imnc",
       "lastmod": "2026-08-27T13:17:40.222Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmtbq5syf013emf07blzvgb1y",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Khowar Corpus for Speech Recognition 🚧",
-      "slug": "khowar-corpus-for-speech-recognition-569a26bc",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmtbq5syf013emf07blzvgb1y",
-      "lastmod": "2026-08-27T16:16:06.615Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmtbq6kf2013mmf07s2qhl6bv",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Khowar Speech Translation Corpus 🚧",
-      "slug": "khowar-speech-translation-corpus-fa974ff9",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmtbq6kf2013mmf07s2qhl6bv",
-      "lastmod": "2026-08-27T16:16:42.206Z",
       "schema_path": null,
       "schema_url": null
     },
@@ -7587,17 +7499,6 @@
       "slug": "wakhi-literature-corpus-a0298c45",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmtk5x5il0052nv07m5unf4w6",
       "lastmod": "2026-09-02T13:59:26.253Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmtk9u5dn0096nv076kom1a7z",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Khowar-English Parallel Corpus 🚧",
-      "slug": "khowar-english-parallel-corpus-09644052",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmtk9u5dn0096nv076kom1a7z",
-      "lastmod": "2026-09-02T15:49:04.571Z",
       "schema_path": null,
       "schema_url": null
     },
@@ -12838,17 +12739,6 @@
       "schema_url": null
     },
     {
-      "id": "cmuh50dte04otny07ot80sg6n",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Northern Pashto Corpus for Speech Recognition 🚧",
-      "slug": "northern-pashto-corpus-for-speech-recogn-4f7d8d52",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmuh50dte04otny07ot80sg6n",
-      "lastmod": "2026-09-25T15:50:21.170Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
       "id": "cmuh552z504p4ny0793z6j6a7",
       "has_schema": false,
       "listed": true,
@@ -13736,28 +13626,6 @@
       "slug": "sylheti-10-hours-tts-male-speaker-c25b0a18",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmwnnjt57015p07kyegvh1ikb",
       "lastmod": "2026-11-27T12:47:10.270Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmwp6zxwy00t407mce4vzq0qf",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Saraiki Corpus for Speech Recognition 🚧",
-      "slug": "saraiki-corpus-for-speech-recognition-8ea0b6dc",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmwp6zxwy00t407mce4vzq0qf",
-      "lastmod": "2026-11-20T16:27:33.874Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmwp90a8200ub07mcxdh4u7zy",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Western Punjabi Corpus for Speech Recognition 🚧",
-      "slug": "western-punjabi-corpus-for-speech-recogn-68d564d8",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmwp90a8200ub07mcxdh4u7zy",
-      "lastmod": "2026-11-20T17:23:49.058Z",
       "schema_path": null,
       "schema_url": null
     },

@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-11-28  
-**Total datasets in sitemap:** 1266  
+**Last updated:** 2026-12-03  
+**Total datasets in sitemap:** 1254  
 **Schemas registered:** 419 ✅  
-**Schemas missing:** 847 ❌  
+**Schemas missing:** 835 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -95,8 +95,6 @@ data programmatically.
 | `cmj8ddapc02c8mb07l6wyr882` | Mozilla Common Voice Text Language Identification dataset | `mozilla-common-voice-text-language-ident-b1b3aae0` | [link](https://mozilladatacollective.com/datasets/cmj8ddapc02c8mb07l6wyr882) | ✅ |
 | `cmj8fdiyv02egmb07m2wfdltm` | Bati-MultiDialectalASR-Dataset | `bati-multidialectalasr-dataset-fd003ed0` | [link](https://mozilladatacollective.com/datasets/cmj8fdiyv02egmb07m2wfdltm) | ❌ |
 | `cmj8g2kw902fwmb07hub8puq8` | Teke-Laali-TTS-Dataset | `teke-laali-tts-dataset-7e5379fe` | [link](https://mozilladatacollective.com/datasets/cmj8g2kw902fwmb07hub8puq8) | ❌ |
-| `cmj8mjbas02lmmk07glipgg79` | AI on the Frontline: Evaluating Large Language Models in Real-World Conflict Resolution | `ai-on-the-frontline-evaluating-large-lan-b3891396` | [link](https://mozilladatacollective.com/datasets/cmj8mjbas02lmmk07glipgg79) | ❌ |
-| `cmj8mkwot02ltmb07a8pyg3ne` | Improving AI Conflict Resolution Capacities: A Prompts-Based Evaluation | `improving-ai-conflict-resolution-capacit-ec1c087e` | [link](https://mozilladatacollective.com/datasets/cmj8mkwot02ltmb07a8pyg3ne) | ❌ |
 | `cmjcc6g9z06c7mk07yolcdyjr` | Archivo de la Comisionada María de los Ángeles Guzmán García (COTAI Nuevo León / InfoNL) | `archivo-de-la-comisionada-mar-a-de-los-n-86187fb6` | [link](https://mozilladatacollective.com/datasets/cmjcc6g9z06c7mk07yolcdyjr) | ❌ |
 | `cmjepxo6t08nmmk07iauvua6v` | DhoNam: Dholuo Speech dataset | `dhonam-dholuo-speech-dataset-b06e2acf` | [link](https://mozilladatacollective.com/datasets/cmjepxo6t08nmmk07iauvua6v) | ❌ |
 | `cmjhe0xap09gamb078g9loi3q` | Surmiran Newspaper Corpus | `surmiran-newspaper-corpus-83df8952` | [link](https://mozilladatacollective.com/datasets/cmjhe0xap09gamb078g9loi3q) | ❌ |
@@ -434,7 +432,7 @@ data programmatically.
 | `cmpzgijrk001cnx0732jcpyc9` | OSHA Severe Injuries by Employer 2015-2025  | `osha-severe-injuries-by-employer-2015-20-d890e565` | [link](https://mozilladatacollective.com/datasets/cmpzgijrk001cnx0732jcpyc9) | ❌ |
 | `cmpzgm29a001hnx07px74x658` | Buscadores Temáticos de la Plataforma Nacional de Transparencia (PNT) de México  | `buscadores-tem-ticos-de-la-plataforma-na-f9a77536` | [link](https://mozilladatacollective.com/datasets/cmpzgm29a001hnx07px74x658) | ❌ |
 | `cmpzkqaqu0065nv070bdv5hfj` | TermOfis terminology database Breton-French | `termofis-terminology-database-breton-fre-bef3c0e5` | [link](https://mozilladatacollective.com/datasets/cmpzkqaqu0065nv070bdv5hfj) | ❌ |
-| `cmq16k8qa01bvnr07i2x92yry` | Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial) | `brazilian-sign-language-libras-healthcar-d400cf18` | [link](https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry) | ❌ |
+| `cmq16k8qa01bvnr07i2x92yry` | Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial) | `brazilian-sign-language-libras-healthcar-b2def484` | [link](https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry) | ❌ |
 | `cmq5ga41w007xmg07i73vv0j0` | CoVoST 2 English - Mongolian | `covost-2-english-mongolian-ae5954b4` | [link](https://mozilladatacollective.com/datasets/cmq5ga41w007xmg07i73vv0j0) | ❌ |
 | `cmq6q6tjz0195o3078oodsoeu` | AIRI AI4TALK Meadow Mari-Russian Translation | `airi-ai4talk-meadow-mari-russian-transla-dd0c744c` | [link](https://mozilladatacollective.com/datasets/cmq6q6tjz0195o3078oodsoeu) | ❌ |
 | `cmq80dcwp00xrl20740m9o1k5` | Public Company Federal Compliance Records — Q3 2026 | `public-company-federal-compliance-record-e28404f3` | [link](https://mozilladatacollective.com/datasets/cmq80dcwp00xrl20740m9o1k5) | ❌ |
@@ -544,7 +542,6 @@ data programmatically.
 | `cmrbad2ho00o5nz07t3vjmdnd` | Adjuntos Solicitudes Información — Aguascalientes | `adjuntos-solicitudes-informaci-n-aguasca-fa5dc9c0` | [link](https://mozilladatacollective.com/datasets/cmrbad2ho00o5nz07t3vjmdnd) | ❌ |
 | `cmrdfjave008uo307ett7d4km` | Medical Domain Mexican Spanish Speech Corpus (MEDMEX) | `medical-domain-mexican-spanish-speech-co-7727e3ee` | [link](https://mozilladatacollective.com/datasets/cmrdfjave008uo307ett7d4km) | ✅ |
 | `cmrdfk4ao007po1070z5f4kem` | Conversational Speech in Gujarati in the Medical Domain | `conversational-speech-in-gujarati-in-the-5f536a68` | [link](https://mozilladatacollective.com/datasets/cmrdfk4ao007po1070z5f4kem) | ✅ |
-| `cmrftle0s01fsnv0755jw602i` | Brazilian Sign Language (Libras) Healthcare Corpus | `brazilian-sign-language-libras-healthcar-57006fe4` | [link](https://mozilladatacollective.com/datasets/cmrftle0s01fsnv0755jw602i) | ❌ |
 | `cmrkqy18t006imm074waw5jbg` | Kannada Text Corpus | `kannada-text-corpus-b95eb8c6` | [link](https://mozilladatacollective.com/datasets/cmrkqy18t006imm074waw5jbg) | ❌ |
 | `cmrkuhnzh0001mp07xtyjzld0` | Adjuntos Solicitudes Información — Estado de México | `adjuntos-solicitudes-informaci-n-estado-197b55d6` | [link](https://mozilladatacollective.com/datasets/cmrkuhnzh0001mp07xtyjzld0) | ❌ |
 | `cmrl1mofx005qnu07sa7jeue5` | Adjuntos Solicitudes Información — Oaxaca | `adjuntos-solicitudes-informaci-n-oaxaca-11734e88` | [link](https://mozilladatacollective.com/datasets/cmrl1mofx005qnu07sa7jeue5) | ❌ |
@@ -631,7 +628,6 @@ data programmatically.
 | `cmrxj3dus002fl407nbjb6lmc` |  Sindhi Alpaca | `sindhi-alpaca-f573013f` | [link](https://mozilladatacollective.com/datasets/cmrxj3dus002fl407nbjb6lmc) | ❌ |
 | `cmrxj3m5q0021o907tnm6c9jp` | A Kanuri Sociocultural Dataset | `a-kanuri-sociocultural-dataset-716f9a4b` | [link](https://mozilladatacollective.com/datasets/cmrxj3m5q0021o907tnm6c9jp) | ❌ |
 | `cmrxo0ayv008vl40743ndzpbr` | MMLU ProX Sndhi | `mmlu-prox-sndhi-7b5de314` | [link](https://mozilladatacollective.com/datasets/cmrxo0ayv008vl40743ndzpbr) | ❌ |
-| `cmrxokivf009bl4076o9i6wx0` | African Actions Annotated Videos for AI (Health Domain) | `african-actions-annotated-videos-for-ai-747ab3d0` | [link](https://mozilladatacollective.com/datasets/cmrxokivf009bl4076o9i6wx0) | ❌ |
 | `cmrxrbueb00bll407nsqplz8t` | A Bakoko Sociocultural Dataset | `a-bakoko-sociocultural-dataset-bff2bde8` | [link](https://mozilladatacollective.com/datasets/cmrxrbueb00bll407nsqplz8t) | ❌ |
 | `cmryvqp3v014ro907pnnrblm6` | Priangan Dialect of Sundanese-IND-ENG-ARB Parallel Corpus | `priangan-dialect-of-sundanese-ind-eng-ar-fec67ae0` | [link](https://mozilladatacollective.com/datasets/cmryvqp3v014ro907pnnrblm6) | ❌ |
 | `cmryvrc6i014vo90786kriix5` | Common Voice Scripted Speech 26.0 - Southern American English | `common-voice-scripted-speech-26-0-southe-d50b474b` | [link](https://mozilladatacollective.com/datasets/cmryvrc6i014vo90786kriix5) | ❌ |
@@ -665,7 +661,6 @@ data programmatically.
 | `cmssxpm5q02ylmf07ro4vzrls` | Nwāchā Munā | `nw-ch-mun-f001a03f` | [link](https://mozilladatacollective.com/datasets/cmssxpm5q02ylmf07ro4vzrls) | ❌ |
 | `cmsxiwqdo000fny07e5fx0yi5` | Lost In Transcription Competition - Development Data (Javanese-Indonesian) | `lost-in-transcription-competition-develo-4628e8de` | [link](https://mozilladatacollective.com/datasets/cmsxiwqdo000fny07e5fx0yi5) | ❌ |
 | `cmszkb3s901wvny07pkz816wx` | Single Speaker Urdu TTS dataset (Female Speaker, South Punjab) | `single-speaker-urdu-tts-dataset-female-s-1a2318e3` | [link](https://mozilladatacollective.com/datasets/cmszkb3s901wvny07pkz816wx) | ❌ |
-| `cmt09mjq0005xl107yuqi873h` | 🚧 Khowar Multimodal Dataset 🚧 | `khowar-multimodal-dataset-e5e3ecf7` | [link](https://mozilladatacollective.com/datasets/cmt09mjq0005xl107yuqi873h) | ❌ |
 | `cmt6ft8jp02vanz075sg7xm0m` | Indonesian-Spanish Learner Corpus | `indonesian-spanish-learner-corpus-bb47c605` | [link](https://mozilladatacollective.com/datasets/cmt6ft8jp02vanz075sg7xm0m) | ❌ |
 | `cmt7e4pfp004nnz08j3shtpcx` | Free Form Sheng (Swahili-English Code-Switching) Speech in the Mobile Money Domain | `free-form-sheng-swahili-english-code-swi-1bdfd267` | [link](https://mozilladatacollective.com/datasets/cmt7e4pfp004nnz08j3shtpcx) | ❌ |
 | `cmt7ly2jb002mns07yuplkfbk` | 🚧 Southeast Asian Hokkien TTS dataset 🚧 | `southeast-asian-hokkien-tts-dataset-616f92bb` | [link](https://mozilladatacollective.com/datasets/cmt7ly2jb002mns07yuplkfbk) | ❌ |
@@ -674,11 +669,8 @@ data programmatically.
 | `cmt7m01xd002cnq07pn27wsfw` | 🚧 Southeast Asian Cantonese TTS dataset 🚧 | `southeast-asian-cantonese-tts-dataset-e12e7d91` | [link](https://mozilladatacollective.com/datasets/cmt7m01xd002cnq07pn27wsfw) | ❌ |
 | `cmt7m0goz002yns07tbz09iht` |  🚧 Southeast Asian Tamil TTS Dataset 🚧 | `southeast-asian-tamil-tts-dataset-d0232883` | [link](https://mozilladatacollective.com/datasets/cmt7m0goz002yns07tbz09iht) | ❌ |
 | `cmtan0jl3006dnr07hp1a9p2b` | Lost In Transcription Competition - Development Data (Nahuatl-Spanish) | `lost-in-transcription-competition-develo-2942cb5d` | [link](https://mozilladatacollective.com/datasets/cmtan0jl3006dnr07hp1a9p2b) | ❌ |
-| `cmtbjawbq00vumf07sccmkkyh` | 🚧 Northern Pashto Multimodal Dataset 🚧 | `northern-pashto-multimodal-dataset-cce87733` | [link](https://mozilladatacollective.com/datasets/cmtbjawbq00vumf07sccmkkyh) | ❌ |
 | `cmtbjkm6400vbnr075arsqkst` | Semarang Dialect-Javanese Parallel Corpus (IND|JAV|ENG|ARB) | `semarang-dialect-javanese-parallel-corpu-e63188cd` | [link](https://mozilladatacollective.com/datasets/cmtbjkm6400vbnr075arsqkst) | ❌ |
 | `cmtbjsbum00vmnr0701e5imnc` | Lumajang Dialect-Javanese Parallel Corpus | `lumajang-dialect-javanese-parallel-corpu-161efe27` | [link](https://mozilladatacollective.com/datasets/cmtbjsbum00vmnr0701e5imnc) | ❌ |
-| `cmtbq5syf013emf07blzvgb1y` | 🚧 Khowar Corpus for Speech Recognition 🚧 | `khowar-corpus-for-speech-recognition-569a26bc` | [link](https://mozilladatacollective.com/datasets/cmtbq5syf013emf07blzvgb1y) | ❌ |
-| `cmtbq6kf2013mmf07s2qhl6bv` | 🚧 Khowar Speech Translation Corpus 🚧 | `khowar-speech-translation-corpus-fa974ff9` | [link](https://mozilladatacollective.com/datasets/cmtbq6kf2013mmf07s2qhl6bv) | ❌ |
 | `cmtd1s2lz002jnw071xv2t2zr` | TTS Sundanese - Sunda Priangan with Bandung Dialect | `tts-sundanese-sunda-priangan-with-bandun-417325b2` | [link](https://mozilladatacollective.com/datasets/cmtd1s2lz002jnw071xv2t2zr) | ❌ |
 | `cmtd1sdy7002nnw0791oxzm98` | A Malimba Sociocultural Dataset | `a-malimba-sociocultural-dataset-21b7b85f` | [link](https://mozilladatacollective.com/datasets/cmtd1sdy7002nnw0791oxzm98) | ❌ |
 | `cmtd63lw2007fnw07uryk8ylm` | 🚧 Hindi Vintage Scripted Narrative // Rights-Cleared · 20 Hours 🚧 | `hindi-vintage-scripted-narrative-rights-ddc9b912` | [link](https://mozilladatacollective.com/datasets/cmtd63lw2007fnw07uryk8ylm) | ❌ |
@@ -707,7 +699,6 @@ data programmatically.
 | `cmtk5j4s2004unv07serrr1n8` | Indonesian-Multidialect Lip-Record Speech Corpus | `indonesian-multidialect-lip-record-speec-513c8330` | [link](https://mozilladatacollective.com/datasets/cmtk5j4s2004unv07serrr1n8) | ❌ |
 | `cmtk5wxm5004ynv07rlamzlif` | Ormuri Bilingual Dictionary by Rozi Khan Burki | `ormuri-bilingual-dictionary-by-rozi-khan-ca006ee1` | [link](https://mozilladatacollective.com/datasets/cmtk5wxm5004ynv07rlamzlif) | ❌ |
 | `cmtk5x5il0052nv07m5unf4w6` | Wakhi Literature Corpus | `wakhi-literature-corpus-a0298c45` | [link](https://mozilladatacollective.com/datasets/cmtk5x5il0052nv07m5unf4w6) | ❌ |
-| `cmtk9u5dn0096nv076kom1a7z` | 🚧 Khowar-English Parallel Corpus 🚧 | `khowar-english-parallel-corpus-09644052` | [link](https://mozilladatacollective.com/datasets/cmtk9u5dn0096nv076kom1a7z) | ❌ |
 | `cmtk9vv1l008nnm07y9vn4q6n` | Indonesian Acculturation Culture - Image Corpus | `indonesian-acculturation-culture-image-c-c6e48b37` | [link](https://mozilladatacollective.com/datasets/cmtk9vv1l008nnm07y9vn4q6n) | ❌ |
 | `cmtkf877400fnnv073tl63yl8` | Palula Literature Corpus | `palula-literature-corpus-8c44b0d4` | [link](https://mozilladatacollective.com/datasets/cmtkf877400fnnv073tl63yl8) | ❌ |
 | `cmtlk486f01xknv07nr1z8sr8` | Indonesia Lip-Record Speech Dataset | `indonesia-lip-record-speech-dataset-9dee1185` | [link](https://mozilladatacollective.com/datasets/cmtlk486f01xknv07nr1z8sr8) | ❌ |
@@ -1184,7 +1175,6 @@ data programmatically.
 | `cmufi5stj02y7ny0727487cu2` | LRAC 2.0 Common Voice 26.0 Bundle | `lrac-2-0-common-voice-26-0-bundle-a628996b` | [link](https://mozilladatacollective.com/datasets/cmufi5stj02y7ny0727487cu2) | ❌ |
 | `cmuh4ozy804olny07mu2h0kjm` | 🚧 Tagalog Voice Notes ASR Dataset (45 hours) 🚧 | `tagalog-voice-notes-asr-dataset-45-hours-af5dbf62` | [link](https://mozilladatacollective.com/datasets/cmuh4ozy804olny07mu2h0kjm) | ❌ |
 | `cmuh4z6sw04opny07obm3ze3e` | English 10 Hours Medical Speech Evaluation Dataset  (Synthetic) | `english-10-hours-medical-speech-evaluati-d9997109` | [link](https://mozilladatacollective.com/datasets/cmuh4z6sw04opny07obm3ze3e) | ❌ |
-| `cmuh50dte04otny07ot80sg6n` | 🚧 Northern Pashto Corpus for Speech Recognition 🚧 | `northern-pashto-corpus-for-speech-recogn-4f7d8d52` | [link](https://mozilladatacollective.com/datasets/cmuh50dte04otny07ot80sg6n) | ❌ |
 | `cmuh552z504p4ny0793z6j6a7` | BAHANA: Parallel Corpus IND-ENG-ARB  | `bahana-parallel-corpus-ind-eng-arb-42cc2e7c` | [link](https://mozilladatacollective.com/datasets/cmuh552z504p4ny0793z6j6a7) | ❌ |
 | `cmuincgum05x5ny07fl4h96f9` | IND-Magelang Traffic Signs and Facilities | `ind-magelang-traffic-signs-and-facilitie-9d3d12c8` | [link](https://mozilladatacollective.com/datasets/cmuincgum05x5ny07fl4h96f9) | ❌ |
 | `cmul9a3f008diny07cluf265u` | Common Voice Scripted Speech 27.0 - Pashto | `common-voice-scripted-speech-27-0-pashto-428b54b8` | [link](https://mozilladatacollective.com/datasets/cmul9a3f008diny07cluf265u) | ✅ |
@@ -1266,8 +1256,6 @@ data programmatically.
 | `cmwjngba400cu07ml5wd0kfwe` | 🚧 Indonesian Accented Read Speech Corpus 🚧 | `indonesian-accented-read-speech-corpus-0a8f32cc` | [link](https://mozilladatacollective.com/datasets/cmwjngba400cu07ml5wd0kfwe) | ❌ |
 | `cmwnnj36s018y07mkgg76s92x` | 🚧 Rangpuri 10 Hours TTS (Male Speaker) 🚧 | `rangpuri-10-hours-tts-male-speaker-5620d339` | [link](https://mozilladatacollective.com/datasets/cmwnnj36s018y07mkgg76s92x) | ❌ |
 | `cmwnnjt57015p07kyegvh1ikb` | 🚧 Sylheti 10 Hours TTS (Male Speaker) 🚧 | `sylheti-10-hours-tts-male-speaker-c25b0a18` | [link](https://mozilladatacollective.com/datasets/cmwnnjt57015p07kyegvh1ikb) | ❌ |
-| `cmwp6zxwy00t407mce4vzq0qf` | 🚧 Saraiki Corpus for Speech Recognition 🚧 | `saraiki-corpus-for-speech-recognition-8ea0b6dc` | [link](https://mozilladatacollective.com/datasets/cmwp6zxwy00t407mce4vzq0qf) | ❌ |
-| `cmwp90a8200ub07mcxdh4u7zy` | 🚧 Western Punjabi Corpus for Speech Recognition 🚧 | `western-punjabi-corpus-for-speech-recogn-68d564d8` | [link](https://mozilladatacollective.com/datasets/cmwp90a8200ub07mcxdh4u7zy) | ❌ |
 | `cmwv1a3a000hj06nu7lmxjw13` | 🚧 Spanish Micro-learnings by International Experts (Audio Podcast) 🚧 | `spanish-micro-learnings-by-international-144dcfa6` | [link](https://mozilladatacollective.com/datasets/cmwv1a3a000hj06nu7lmxjw13) | ❌ |
 | `cmww24e76004107nru03qzipw` | CurateLM public code sample | `curatelm-public-code-sample-3cb80285` | [link](https://mozilladatacollective.com/datasets/cmww24e76004107nru03qzipw) | ❌ |
 | `cmwyyzif100ti07lbwkiz11xt` | 🚧 Saraiki Read-Speech TTS — Studio Clean single voice (Speaker-08) (9.2 h, 1 voice) 🚧 | `saraiki-read-speech-tts-studio-clean-sin-3866f0f9` | [link](https://mozilladatacollective.com/datasets/cmwyyzif100ti07lbwkiz11xt) | ❌ |
