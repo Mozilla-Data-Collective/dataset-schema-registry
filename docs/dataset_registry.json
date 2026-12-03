@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T06:09:21.320434+00:00",
-  "total": 1266,
+  "updated_at": "2026-12-03T05:14:13.350053+00:00",
+  "total": 1254,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -533,20 +533,6 @@
       "lastmod": "2026-05-11T08:27:15.625Z",
       "name": "Teke-Laali-TTS-Dataset",
       "slug": "teke-laali-tts-dataset-7e5379fe"
-    },
-    {
-      "id": "cmj8mjbas02lmmk07glipgg79",
-      "url": "https://mozilladatacollective.com/datasets/cmj8mjbas02lmmk07glipgg79",
-      "lastmod": "2026-10-22T08:41:28.001Z",
-      "name": "AI on the Frontline: Evaluating Large Language Models in Real-World Conflict Resolution",
-      "slug": "ai-on-the-frontline-evaluating-large-lan-b3891396"
-    },
-    {
-      "id": "cmj8mkwot02ltmb07a8pyg3ne",
-      "url": "https://mozilladatacollective.com/datasets/cmj8mkwot02ltmb07a8pyg3ne",
-      "lastmod": "2026-11-03T11:41:20.500Z",
-      "name": "Improving AI Conflict Resolution Capacities: A Prompts-Based Evaluation",
-      "slug": "improving-ai-conflict-resolution-capacit-ec1c087e"
     },
     {
       "id": "cmjcc6g9z06c7mk07yolcdyjr",
@@ -2910,9 +2896,9 @@
     {
       "id": "cmq16k8qa01bvnr07i2x92yry",
       "url": "https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry",
-      "lastmod": "2026-08-17T15:33:06.531Z",
+      "lastmod": "2026-12-02T11:58:39.953Z",
       "name": "Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial)",
-      "slug": "brazilian-sign-language-libras-healthcar-d400cf18"
+      "slug": "brazilian-sign-language-libras-healthcar-b2def484"
     },
     {
       "id": "cmq5ga41w007xmg07i73vv0j0",
@@ -3678,13 +3664,6 @@
       "slug": "conversational-speech-in-gujarati-in-the-5f536a68"
     },
     {
-      "id": "cmrftle0s01fsnv0755jw602i",
-      "url": "https://mozilladatacollective.com/datasets/cmrftle0s01fsnv0755jw602i",
-      "lastmod": "2026-11-24T13:29:32.798Z",
-      "name": "Brazilian Sign Language (Libras) Healthcare Corpus",
-      "slug": "brazilian-sign-language-libras-healthcar-57006fe4"
-    },
-    {
       "id": "cmrkqy18t006imm074waw5jbg",
       "url": "https://mozilladatacollective.com/datasets/cmrkqy18t006imm074waw5jbg",
       "lastmod": "2026-07-14T14:28:34.637Z",
@@ -4287,13 +4266,6 @@
       "slug": "mmlu-prox-sndhi-7b5de314"
     },
     {
-      "id": "cmrxokivf009bl4076o9i6wx0",
-      "url": "https://mozilladatacollective.com/datasets/cmrxokivf009bl4076o9i6wx0",
-      "lastmod": "2026-10-27T21:23:44.090Z",
-      "name": "African Actions Annotated Videos for AI (Health Domain)",
-      "slug": "african-actions-annotated-videos-for-ai-747ab3d0"
-    },
-    {
       "id": "cmrxrbueb00bll407nsqplz8t",
       "url": "https://mozilladatacollective.com/datasets/cmrxrbueb00bll407nsqplz8t",
       "lastmod": "2026-07-23T17:00:19.235Z",
@@ -4525,13 +4497,6 @@
       "slug": "single-speaker-urdu-tts-dataset-female-s-1a2318e3"
     },
     {
-      "id": "cmt09mjq0005xl107yuqi873h",
-      "url": "https://mozilladatacollective.com/datasets/cmt09mjq0005xl107yuqi873h",
-      "lastmod": "2026-08-20T18:06:29.023Z",
-      "name": "🚧 Khowar Multimodal Dataset 🚧",
-      "slug": "khowar-multimodal-dataset-e5e3ecf7"
-    },
-    {
       "id": "cmt6ft8jp02vanz075sg7xm0m",
       "url": "https://mozilladatacollective.com/datasets/cmt6ft8jp02vanz075sg7xm0m",
       "lastmod": "2026-08-23T23:27:33.253Z",
@@ -4588,13 +4553,6 @@
       "slug": "lost-in-transcription-competition-develo-2942cb5d"
     },
     {
-      "id": "cmtbjawbq00vumf07sccmkkyh",
-      "url": "https://mozilladatacollective.com/datasets/cmtbjawbq00vumf07sccmkkyh",
-      "lastmod": "2026-08-28T23:15:46.744Z",
-      "name": "🚧 Northern Pashto Multimodal Dataset 🚧",
-      "slug": "northern-pashto-multimodal-dataset-cce87733"
-    },
-    {
       "id": "cmtbjkm6400vbnr075arsqkst",
       "url": "https://mozilladatacollective.com/datasets/cmtbjkm6400vbnr075arsqkst",
       "lastmod": "2026-08-27T13:11:40.348Z",
@@ -4607,20 +4565,6 @@
       "lastmod": "2026-08-27T13:17:40.222Z",
       "name": "Lumajang Dialect-Javanese Parallel Corpus",
       "slug": "lumajang-dialect-javanese-parallel-corpu-161efe27"
-    },
-    {
-      "id": "cmtbq5syf013emf07blzvgb1y",
-      "url": "https://mozilladatacollective.com/datasets/cmtbq5syf013emf07blzvgb1y",
-      "lastmod": "2026-08-27T16:16:06.615Z",
-      "name": "🚧 Khowar Corpus for Speech Recognition 🚧",
-      "slug": "khowar-corpus-for-speech-recognition-569a26bc"
-    },
-    {
-      "id": "cmtbq6kf2013mmf07s2qhl6bv",
-      "url": "https://mozilladatacollective.com/datasets/cmtbq6kf2013mmf07s2qhl6bv",
-      "lastmod": "2026-08-27T16:16:42.206Z",
-      "name": "🚧 Khowar Speech Translation Corpus 🚧",
-      "slug": "khowar-speech-translation-corpus-fa974ff9"
     },
     {
       "id": "cmtd1s2lz002jnw071xv2t2zr",
@@ -4817,13 +4761,6 @@
       "lastmod": "2026-09-02T13:59:26.253Z",
       "name": "Wakhi Literature Corpus",
       "slug": "wakhi-literature-corpus-a0298c45"
-    },
-    {
-      "id": "cmtk9u5dn0096nv076kom1a7z",
-      "url": "https://mozilladatacollective.com/datasets/cmtk9u5dn0096nv076kom1a7z",
-      "lastmod": "2026-09-02T15:49:04.571Z",
-      "name": "🚧 Khowar-English Parallel Corpus 🚧",
-      "slug": "khowar-english-parallel-corpus-09644052"
     },
     {
       "id": "cmtk9vv1l008nnm07y9vn4q6n",
@@ -8158,13 +8095,6 @@
       "slug": "english-10-hours-medical-speech-evaluati-d9997109"
     },
     {
-      "id": "cmuh50dte04otny07ot80sg6n",
-      "url": "https://mozilladatacollective.com/datasets/cmuh50dte04otny07ot80sg6n",
-      "lastmod": "2026-09-25T15:50:21.170Z",
-      "name": "🚧 Northern Pashto Corpus for Speech Recognition 🚧",
-      "slug": "northern-pashto-corpus-for-speech-recogn-4f7d8d52"
-    },
-    {
       "id": "cmuh552z504p4ny0793z6j6a7",
       "url": "https://mozilladatacollective.com/datasets/cmuh552z504p4ny0793z6j6a7",
       "lastmod": "2026-09-25T15:54:00.402Z",
@@ -8730,20 +8660,6 @@
       "lastmod": "2026-11-27T12:47:10.270Z",
       "name": "🚧 Sylheti 10 Hours TTS (Male Speaker) 🚧",
       "slug": "sylheti-10-hours-tts-male-speaker-c25b0a18"
-    },
-    {
-      "id": "cmwp6zxwy00t407mce4vzq0qf",
-      "url": "https://mozilladatacollective.com/datasets/cmwp6zxwy00t407mce4vzq0qf",
-      "lastmod": "2026-11-20T16:27:33.874Z",
-      "name": "🚧 Saraiki Corpus for Speech Recognition 🚧",
-      "slug": "saraiki-corpus-for-speech-recognition-8ea0b6dc"
-    },
-    {
-      "id": "cmwp90a8200ub07mcxdh4u7zy",
-      "url": "https://mozilladatacollective.com/datasets/cmwp90a8200ub07mcxdh4u7zy",
-      "lastmod": "2026-11-20T17:23:49.058Z",
-      "name": "🚧 Western Punjabi Corpus for Speech Recognition 🚧",
-      "slug": "western-punjabi-corpus-for-speech-recogn-68d564d8"
     },
     {
       "id": "cmwv1a3a000hj06nu7lmxjw13",
