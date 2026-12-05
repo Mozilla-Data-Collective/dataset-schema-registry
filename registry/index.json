@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-03T05:14:28.643087+00:00",
+  "generated_at": "2026-12-05T05:10:08.315656+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1254,
+    "listed_datasets": 1255,
     "with_schema": 419,
-    "without_schema": 835,
+    "without_schema": 836,
     "schemas_total": 420,
     "unlisted_schemas": 1
   },
@@ -4570,9 +4570,9 @@
       "has_schema": false,
       "listed": true,
       "name": "Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial)",
-      "slug": "brazilian-sign-language-libras-healthcar-b2def484",
+      "slug": "brazilian-sign-language-libras-healthcar-e9984058",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry",
-      "lastmod": "2026-12-02T11:58:39.953Z",
+      "lastmod": "2026-12-04T13:28:55.514Z",
       "schema_path": null,
       "schema_url": null
     },
@@ -13813,6 +13813,17 @@
       "slug": "saraiki-read-speech-tts-dialect-balanced-f0aaacde",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmwyz42fz00t107nxvxmcjf35",
       "lastmod": "2026-11-27T12:44:43.446Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmx92disi03y408mhubd20kcg",
+      "has_schema": false,
+      "listed": true,
+      "name": "Libras Healthcare Corpus (Brazilian Sign Language)",
+      "slug": "libras-healthcare-corpus-brazilian-sign-3c21d60f",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg",
+      "lastmod": "2026-12-04T14:13:32.898Z",
       "schema_path": null,
       "schema_url": null
     }

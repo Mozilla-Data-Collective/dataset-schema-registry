@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-03  
-**Total datasets in sitemap:** 1254  
+**Last updated:** 2026-12-05  
+**Total datasets in sitemap:** 1255  
 **Schemas registered:** 419 ✅  
-**Schemas missing:** 835 ❌  
+**Schemas missing:** 836 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -432,7 +432,7 @@ data programmatically.
 | `cmpzgijrk001cnx0732jcpyc9` | OSHA Severe Injuries by Employer 2015-2025  | `osha-severe-injuries-by-employer-2015-20-d890e565` | [link](https://mozilladatacollective.com/datasets/cmpzgijrk001cnx0732jcpyc9) | ❌ |
 | `cmpzgm29a001hnx07px74x658` | Buscadores Temáticos de la Plataforma Nacional de Transparencia (PNT) de México  | `buscadores-tem-ticos-de-la-plataforma-na-f9a77536` | [link](https://mozilladatacollective.com/datasets/cmpzgm29a001hnx07px74x658) | ❌ |
 | `cmpzkqaqu0065nv070bdv5hfj` | TermOfis terminology database Breton-French | `termofis-terminology-database-breton-fre-bef3c0e5` | [link](https://mozilladatacollective.com/datasets/cmpzkqaqu0065nv070bdv5hfj) | ❌ |
-| `cmq16k8qa01bvnr07i2x92yry` | Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial) | `brazilian-sign-language-libras-healthcar-b2def484` | [link](https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry) | ❌ |
+| `cmq16k8qa01bvnr07i2x92yry` | Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial) | `brazilian-sign-language-libras-healthcar-e9984058` | [link](https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry) | ❌ |
 | `cmq5ga41w007xmg07i73vv0j0` | CoVoST 2 English - Mongolian | `covost-2-english-mongolian-ae5954b4` | [link](https://mozilladatacollective.com/datasets/cmq5ga41w007xmg07i73vv0j0) | ❌ |
 | `cmq6q6tjz0195o3078oodsoeu` | AIRI AI4TALK Meadow Mari-Russian Translation | `airi-ai4talk-meadow-mari-russian-transla-dd0c744c` | [link](https://mozilladatacollective.com/datasets/cmq6q6tjz0195o3078oodsoeu) | ❌ |
 | `cmq80dcwp00xrl20740m9o1k5` | Public Company Federal Compliance Records — Q3 2026 | `public-company-federal-compliance-record-e28404f3` | [link](https://mozilladatacollective.com/datasets/cmq80dcwp00xrl20740m9o1k5) | ❌ |
@@ -1273,6 +1273,7 @@ data programmatically.
 | `cmwyz3u5600sz07nxtoqfo7p2` | 🚧 Saraiki Read-Speech TTS — Single voice (Speaker-08) (23.1 h, 1 voice) 🚧 | `saraiki-read-speech-tts-single-voice-spe-7adb3612` | [link](https://mozilladatacollective.com/datasets/cmwyz3u5600sz07nxtoqfo7p2) | ❌ |
 | `cmwyz3y3d00u107lbz9xtctxv` | 🚧 Saraiki Read-Speech TTS — Starter (7.8 h, 2 voices) 🚧 | `saraiki-read-speech-tts-starter-7-8-h-2-9e1cd97e` | [link](https://mozilladatacollective.com/datasets/cmwyz3y3d00u107lbz9xtctxv) | ❌ |
 | `cmwyz42fz00t107nxvxmcjf35` | 🚧 Saraiki Read-Speech TTS — Dialect-balanced (29.9 h, 6 voices) 🚧 | `saraiki-read-speech-tts-dialect-balanced-f0aaacde` | [link](https://mozilladatacollective.com/datasets/cmwyz42fz00t107nxvxmcjf35) | ❌ |
+| `cmx92disi03y408mhubd20kcg` | Libras Healthcare Corpus (Brazilian Sign Language) | `libras-healthcare-corpus-brazilian-sign-3c21d60f` | [link](https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg) | ❌ |
 
 ## Schemas without a platform dataset
 
