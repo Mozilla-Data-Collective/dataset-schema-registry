@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T06:06:52.659135+00:00",
-  "total": 1254,
+  "updated_at": "2026-12-05T05:09:55.903163+00:00",
+  "total": 1255,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -2896,9 +2896,9 @@
     {
       "id": "cmq16k8qa01bvnr07i2x92yry",
       "url": "https://mozilladatacollective.com/datasets/cmq16k8qa01bvnr07i2x92yry",
-      "lastmod": "2026-12-02T11:58:39.953Z",
+      "lastmod": "2026-12-04T13:28:55.514Z",
       "name": "Brazilian Sign Language (Libras) Healthcare Corpus (Non Commercial)",
-      "slug": "brazilian-sign-language-libras-healthcar-b2def484"
+      "slug": "brazilian-sign-language-libras-healthcar-e9984058"
     },
     {
       "id": "cmq5ga41w007xmg07i73vv0j0",
@@ -8779,6 +8779,13 @@
       "lastmod": "2026-11-27T12:44:43.446Z",
       "name": "🚧 Saraiki Read-Speech TTS — Dialect-balanced (29.9 h, 6 voices) 🚧",
       "slug": "saraiki-read-speech-tts-dialect-balanced-f0aaacde"
+    },
+    {
+      "id": "cmx92disi03y408mhubd20kcg",
+      "url": "https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg",
+      "lastmod": "2026-12-04T14:13:32.898Z",
+      "name": "Libras Healthcare Corpus (Brazilian Sign Language)",
+      "slug": "libras-healthcare-corpus-brazilian-sign-3c21d60f"
     }
   ]
 }
