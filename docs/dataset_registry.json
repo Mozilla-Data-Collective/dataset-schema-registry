@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T06:09:32.178696+00:00",
-  "total": 1255,
+  "updated_at": "2026-12-08T05:10:38.924967+00:00",
+  "total": 1256,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -1688,13 +1688,6 @@
       "lastmod": "2026-05-25T19:53:57.372Z",
       "name": "Otomí (Hñähñu) TTS Voz Masculina",
       "slug": "otom-h-h-u-tts-voz-masculina-e36eadde"
-    },
-    {
-      "id": "cmo0h34b600n8nx07khjct4iy",
-      "url": "https://mozilladatacollective.com/datasets/cmo0h34b600n8nx07khjct4iy",
-      "lastmod": "2026-04-15T19:58:05.203Z",
-      "name": "UK Sort Codes - ASR Evaluation",
-      "slug": "uk-sort-codes-asr-evaluation-3a75316e"
     },
     {
       "id": "cmo0jfvnw00p1nx070preklt5",
@@ -8786,6 +8779,20 @@
       "lastmod": "2026-12-04T14:13:32.898Z",
       "name": "Libras Healthcare Corpus (Brazilian Sign Language)",
       "slug": "libras-healthcare-corpus-brazilian-sign-3c21d60f"
+    },
+    {
+      "id": "cmxdcorwk004507o3c4850if4",
+      "url": "https://mozilladatacollective.com/datasets/cmxdcorwk004507o3c4850if4",
+      "lastmod": "2026-12-07T14:54:43.418Z",
+      "name": "Moroccan Arabic (Darija) Conversational Speech, 100 hours, transcribed",
+      "slug": "moroccan-arabic-darija-conversational-sp-b0545ee0"
+    },
+    {
+      "id": "cmxdobyew008907mk6e7iy6jw",
+      "url": "https://mozilladatacollective.com/datasets/cmxdobyew008907mk6e7iy6jw",
+      "lastmod": "2026-12-07T19:39:16.088Z",
+      "name": "UK Sort Codes - ASR Evaluation",
+      "slug": "uk-sort-codes-asr-evaluation-0ac91f89"
     }
   ]
 }
