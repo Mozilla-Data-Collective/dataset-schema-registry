@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-05  
-**Total datasets in sitemap:** 1255  
+**Last updated:** 2026-12-08  
+**Total datasets in sitemap:** 1256  
 **Schemas registered:** 419 ✅  
-**Schemas missing:** 836 ❌  
+**Schemas missing:** 837 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -260,7 +260,6 @@ data programmatically.
 | `cmo07ixww00ddmr07enqrrpfw` | Awal Tamazight Dataset | `awal-tamazight-dataset-acc51046` | [link](https://mozilladatacollective.com/datasets/cmo07ixww00ddmr07enqrrpfw) | ❌ |
 | `cmo09pqp300gbnx07xcl42los` | Yoruba-English Code-Switching (YECS) Corpus | `yoruba-english-code-switching-yecs-corpu-bf62f691` | [link](https://mozilladatacollective.com/datasets/cmo09pqp300gbnx07xcl42los) | ❌ |
 | `cmo0cro1g00hlmr07oichasyk` | Otomí (Hñähñu) TTS Voz Masculina | `otom-h-h-u-tts-voz-masculina-e36eadde` | [link](https://mozilladatacollective.com/datasets/cmo0cro1g00hlmr07oichasyk) | ❌ |
-| `cmo0h34b600n8nx07khjct4iy` | UK Sort Codes - ASR Evaluation | `uk-sort-codes-asr-evaluation-3a75316e` | [link](https://mozilladatacollective.com/datasets/cmo0h34b600n8nx07khjct4iy) | ❌ |
 | `cmo0jfvnw00p1nx070preklt5` | LibriVox Czech TTS Female Voice | `librivox-czech-tts-female-voice-dacc0fd3` | [link](https://mozilladatacollective.com/datasets/cmo0jfvnw00p1nx070preklt5) | ❌ |
 | `cmo0qtw7v003knt07u6yupncc` | LibriVox Italian TTS Female Voice | `librivox-italian-tts-female-voice-249d4ed7` | [link](https://mozilladatacollective.com/datasets/cmo0qtw7v003knt07u6yupncc) | ❌ |
 | `cmo1hv2fm001xmk07ity2g0xw` | Kanuri Books Corpus | `kanuri-books-corpus-27351a9f` | [link](https://mozilladatacollective.com/datasets/cmo1hv2fm001xmk07ity2g0xw) | ❌ |
@@ -1274,6 +1273,8 @@ data programmatically.
 | `cmwyz3y3d00u107lbz9xtctxv` | 🚧 Saraiki Read-Speech TTS — Starter (7.8 h, 2 voices) 🚧 | `saraiki-read-speech-tts-starter-7-8-h-2-9e1cd97e` | [link](https://mozilladatacollective.com/datasets/cmwyz3y3d00u107lbz9xtctxv) | ❌ |
 | `cmwyz42fz00t107nxvxmcjf35` | 🚧 Saraiki Read-Speech TTS — Dialect-balanced (29.9 h, 6 voices) 🚧 | `saraiki-read-speech-tts-dialect-balanced-f0aaacde` | [link](https://mozilladatacollective.com/datasets/cmwyz42fz00t107nxvxmcjf35) | ❌ |
 | `cmx92disi03y408mhubd20kcg` | Libras Healthcare Corpus (Brazilian Sign Language) | `libras-healthcare-corpus-brazilian-sign-3c21d60f` | [link](https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg) | ❌ |
+| `cmxdcorwk004507o3c4850if4` | Moroccan Arabic (Darija) Conversational Speech, 100 hours, transcribed | `moroccan-arabic-darija-conversational-sp-b0545ee0` | [link](https://mozilladatacollective.com/datasets/cmxdcorwk004507o3c4850if4) | ❌ |
+| `cmxdobyew008907mk6e7iy6jw` | UK Sort Codes - ASR Evaluation | `uk-sort-codes-asr-evaluation-0ac91f89` | [link](https://mozilladatacollective.com/datasets/cmxdobyew008907mk6e7iy6jw) | ❌ |
 
 ## Schemas without a platform dataset
 

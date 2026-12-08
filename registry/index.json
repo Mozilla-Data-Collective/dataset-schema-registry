@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-05T05:10:08.315656+00:00",
+  "generated_at": "2026-12-08T05:10:53.235128+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1255,
+    "listed_datasets": 1256,
     "with_schema": 419,
-    "without_schema": 836,
+    "without_schema": 837,
     "schemas_total": 420,
     "unlisted_schemas": 1
   },
@@ -2670,17 +2670,6 @@
       "slug": "otom-h-h-u-tts-voz-masculina-e36eadde",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmo0cro1g00hlmr07oichasyk",
       "lastmod": "2026-05-25T19:53:57.372Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmo0h34b600n8nx07khjct4iy",
-      "has_schema": false,
-      "listed": true,
-      "name": "UK Sort Codes - ASR Evaluation",
-      "slug": "uk-sort-codes-asr-evaluation-3a75316e",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmo0h34b600n8nx07khjct4iy",
-      "lastmod": "2026-04-15T19:58:05.203Z",
       "schema_path": null,
       "schema_url": null
     },
@@ -13824,6 +13813,28 @@
       "slug": "libras-healthcare-corpus-brazilian-sign-3c21d60f",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg",
       "lastmod": "2026-12-04T14:13:32.898Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxdcorwk004507o3c4850if4",
+      "has_schema": false,
+      "listed": true,
+      "name": "Moroccan Arabic (Darija) Conversational Speech, 100 hours, transcribed",
+      "slug": "moroccan-arabic-darija-conversational-sp-b0545ee0",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxdcorwk004507o3c4850if4",
+      "lastmod": "2026-12-07T14:54:43.418Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxdobyew008907mk6e7iy6jw",
+      "has_schema": false,
+      "listed": true,
+      "name": "UK Sort Codes - ASR Evaluation",
+      "slug": "uk-sort-codes-asr-evaluation-0ac91f89",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxdobyew008907mk6e7iy6jw",
+      "lastmod": "2026-12-07T19:39:16.088Z",
       "schema_path": null,
       "schema_url": null
     }
