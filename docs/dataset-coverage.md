@@ -12,7 +12,7 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-08  
+**Last updated:** 2026-12-09  
 **Total datasets in sitemap:** 1256  
 **Schemas registered:** 419 ✅  
 **Schemas missing:** 837 ❌  
