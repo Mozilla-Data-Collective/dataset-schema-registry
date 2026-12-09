@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:06:35.158916+00:00",
+  "updated_at": "2026-12-09T05:12:27.959707+00:00",
   "total": 1256,
   "datasets": [
     {
@@ -8125,7 +8125,7 @@
     {
       "id": "cmunh938900s8nv07978b0bpo",
       "url": "https://mozilladatacollective.com/datasets/cmunh938900s8nv07978b0bpo",
-      "lastmod": "2026-11-23T12:16:18.916Z",
+      "lastmod": "2026-12-08T13:29:00.204Z",
       "name": "FHIBE Downsampled",
       "slug": "fhibe-downsampled-3bd50b4b"
     },
@@ -8153,35 +8153,35 @@
     {
       "id": "cmur3t40n00d2nv07fy3cnbrg",
       "url": "https://mozilladatacollective.com/datasets/cmur3t40n00d2nv07fy3cnbrg",
-      "lastmod": "2026-11-24T14:35:14.124Z",
+      "lastmod": "2026-12-08T13:29:00.204Z",
       "name": "FHIBE Downsampled Overlays",
       "slug": "fhibe-downsampled-overlays-09724c0a"
     },
     {
       "id": "cmur493eo00cenu06cebwn39k",
       "url": "https://mozilladatacollective.com/datasets/cmur493eo00cenu06cebwn39k",
-      "lastmod": "2026-11-23T12:31:52.708Z",
+      "lastmod": "2026-12-08T13:29:00.204Z",
       "name": "FHIBE Face Crop Align",
       "slug": "fhibe-face-crop-align-4b53e523"
     },
     {
       "id": "cmur4skp600d3nu06ap864rnr",
       "url": "https://mozilladatacollective.com/datasets/cmur4skp600d3nu06ap864rnr",
-      "lastmod": "2026-11-23T12:31:09.766Z",
+      "lastmod": "2026-12-08T13:29:00.204Z",
       "name": "FHIBE Face Crop Only",
       "slug": "fhibe-face-crop-only-76c50278"
     },
     {
       "id": "cmur4xkmm00e3nv073rtjriqo",
       "url": "https://mozilladatacollective.com/datasets/cmur4xkmm00e3nv073rtjriqo",
-      "lastmod": "2026-11-23T12:33:35.098Z",
+      "lastmod": "2026-12-08T13:29:00.204Z",
       "name": "FHIBE Full Resolution",
       "slug": "fhibe-full-resolution-f28f53f7"
     },
     {
       "id": "cmur52dfr00e9nv07dx0i19dh",
       "url": "https://mozilladatacollective.com/datasets/cmur52dfr00e9nv07dx0i19dh",
-      "lastmod": "2026-11-23T12:32:54.657Z",
+      "lastmod": "2026-12-08T13:29:00.204Z",
       "name": "FHIBE Metadata",
       "slug": "fhibe-metadata-3b8434e5"
     },
