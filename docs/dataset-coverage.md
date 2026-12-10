@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-09  
-**Total datasets in sitemap:** 1256  
+**Last updated:** 2026-12-10  
+**Total datasets in sitemap:** 1260  
 **Schemas registered:** 419 ✅  
-**Schemas missing:** 837 ❌  
+**Schemas missing:** 841 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -1275,6 +1275,10 @@ data programmatically.
 | `cmx92disi03y408mhubd20kcg` | Libras Healthcare Corpus (Brazilian Sign Language) | `libras-healthcare-corpus-brazilian-sign-3c21d60f` | [link](https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg) | ❌ |
 | `cmxdcorwk004507o3c4850if4` | Moroccan Arabic (Darija) Conversational Speech, 100 hours, transcribed | `moroccan-arabic-darija-conversational-sp-b0545ee0` | [link](https://mozilladatacollective.com/datasets/cmxdcorwk004507o3c4850if4) | ❌ |
 | `cmxdobyew008907mk6e7iy6jw` | UK Sort Codes - ASR Evaluation | `uk-sort-codes-asr-evaluation-0ac91f89` | [link](https://mozilladatacollective.com/datasets/cmxdobyew008907mk6e7iy6jw) | ❌ |
+| `cmxgctqab021i06mnu2oeaf9r` | AVES (Asymmetric Visual Elicitation of Stereotypes) | `aves-asymmetric-visual-elicitation-of-st-51ca8377` | [link](https://mozilladatacollective.com/datasets/cmxgctqab021i06mnu2oeaf9r) | ❌ |
+| `cmxgcxuh1021p06mnryffamq4` | Indonesian Lip Movement Dataset | `indonesian-lip-movement-dataset-93c99015` | [link](https://mozilladatacollective.com/datasets/cmxgcxuh1021p06mnryffamq4) | ❌ |
+| `cmxgcy0dx024307mkgex9nbm9` | BAHANA: Indonesian–Javanese Multidialect Lip-Recorded Speech Corpus | `bahana-indonesian-javanese-multidialect-352d84e3` | [link](https://mozilladatacollective.com/datasets/cmxgcy0dx024307mkgex9nbm9) | ❌ |
+| `cmxgcyzpa024807mkdsiebib2` | Thematic list of Portuguese websites and version history on Arquivo.pt | `thematic-list-of-portuguese-websites-and-e41a9b5b` | [link](https://mozilladatacollective.com/datasets/cmxgcyzpa024807mkdsiebib2) | ❌ |
 
 ## Schemas without a platform dataset
 

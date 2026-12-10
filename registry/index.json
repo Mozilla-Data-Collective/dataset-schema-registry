@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-09T05:12:42.079789+00:00",
+  "generated_at": "2026-12-10T05:13:33.539465+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1256,
+    "listed_datasets": 1260,
     "with_schema": 419,
-    "without_schema": 837,
+    "without_schema": 841,
     "schemas_total": 420,
     "unlisted_schemas": 1
   },
@@ -13835,6 +13835,50 @@
       "slug": "uk-sort-codes-asr-evaluation-0ac91f89",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmxdobyew008907mk6e7iy6jw",
       "lastmod": "2026-12-07T19:39:16.088Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxgctqab021i06mnu2oeaf9r",
+      "has_schema": false,
+      "listed": true,
+      "name": "AVES (Asymmetric Visual Elicitation of Stereotypes)",
+      "slug": "aves-asymmetric-visual-elicitation-of-st-51ca8377",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxgctqab021i06mnu2oeaf9r",
+      "lastmod": "2026-12-09T16:40:28.499Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxgcxuh1021p06mnryffamq4",
+      "has_schema": false,
+      "listed": true,
+      "name": "Indonesian Lip Movement Dataset",
+      "slug": "indonesian-lip-movement-dataset-93c99015",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxgcxuh1021p06mnryffamq4",
+      "lastmod": "2026-12-09T16:43:40.549Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxgcy0dx024307mkgex9nbm9",
+      "has_schema": false,
+      "listed": true,
+      "name": "BAHANA: Indonesian–Javanese Multidialect Lip-Recorded Speech Corpus",
+      "slug": "bahana-indonesian-javanese-multidialect-352d84e3",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxgcy0dx024307mkgex9nbm9",
+      "lastmod": "2026-12-09T16:43:48.213Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxgcyzpa024807mkdsiebib2",
+      "has_schema": false,
+      "listed": true,
+      "name": "Thematic list of Portuguese websites and version history on Arquivo.pt",
+      "slug": "thematic-list-of-portuguese-websites-and-e41a9b5b",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxgcyzpa024807mkdsiebib2",
+      "lastmod": "2026-12-09T16:44:33.982Z",
       "schema_path": null,
       "schema_url": null
     }
