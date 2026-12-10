@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T06:07:52.111872+00:00",
-  "total": 1256,
+  "updated_at": "2026-12-10T05:13:19.232979+00:00",
+  "total": 1260,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -8793,6 +8793,34 @@
       "lastmod": "2026-12-07T19:39:16.088Z",
       "name": "UK Sort Codes - ASR Evaluation",
       "slug": "uk-sort-codes-asr-evaluation-0ac91f89"
+    },
+    {
+      "id": "cmxgctqab021i06mnu2oeaf9r",
+      "url": "https://mozilladatacollective.com/datasets/cmxgctqab021i06mnu2oeaf9r",
+      "lastmod": "2026-12-09T16:40:28.499Z",
+      "name": "AVES (Asymmetric Visual Elicitation of Stereotypes)",
+      "slug": "aves-asymmetric-visual-elicitation-of-st-51ca8377"
+    },
+    {
+      "id": "cmxgcxuh1021p06mnryffamq4",
+      "url": "https://mozilladatacollective.com/datasets/cmxgcxuh1021p06mnryffamq4",
+      "lastmod": "2026-12-09T16:43:40.549Z",
+      "name": "Indonesian Lip Movement Dataset",
+      "slug": "indonesian-lip-movement-dataset-93c99015"
+    },
+    {
+      "id": "cmxgcy0dx024307mkgex9nbm9",
+      "url": "https://mozilladatacollective.com/datasets/cmxgcy0dx024307mkgex9nbm9",
+      "lastmod": "2026-12-09T16:43:48.213Z",
+      "name": "BAHANA: Indonesian–Javanese Multidialect Lip-Recorded Speech Corpus",
+      "slug": "bahana-indonesian-javanese-multidialect-352d84e3"
+    },
+    {
+      "id": "cmxgcyzpa024807mkdsiebib2",
+      "url": "https://mozilladatacollective.com/datasets/cmxgcyzpa024807mkdsiebib2",
+      "lastmod": "2026-12-09T16:44:33.982Z",
+      "name": "Thematic list of Portuguese websites and version history on Arquivo.pt",
+      "slug": "thematic-list-of-portuguese-websites-and-e41a9b5b"
     }
   ]
 }
