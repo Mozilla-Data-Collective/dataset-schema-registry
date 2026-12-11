@@ -12,9 +12,9 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-10  
-**Total datasets in sitemap:** 1260  
-**Schemas registered:** 419 ✅  
+**Last updated:** 2026-12-11  
+**Total datasets in sitemap:** 1240  
+**Schemas registered:** 399 ✅  
 **Schemas missing:** 841 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
@@ -794,16 +794,6 @@ data programmatically.
 | `cmu2uwm3f002cmr077w07fj1v` | Kakataibo: Fieldwork 2006-2007 | `kakataibo-fieldwork-2006-2007-e341aa93` | [link](https://mozilladatacollective.com/datasets/cmu2uwm3f002cmr077w07fj1v) | ❌ |
 | `cmu43jd6u0010mi07kl431xrw` | Common Voice Scripted Speech 27.0 - Uzbek | `common-voice-scripted-speech-27-0-uzbek-b7e9d475` | [link](https://mozilladatacollective.com/datasets/cmu43jd6u0010mi07kl431xrw) | ✅ |
 | `cmu43khxw0014mi074lat13ey` | Common Voice Spontaneous Speech 5.0 - Irish | `common-voice-spontaneous-speech-5-0-iris-a7c940f7` | [link](https://mozilladatacollective.com/datasets/cmu43khxw0014mi074lat13ey) | ✅ |
-| `cmu5jplf300nwmh07iqvk9leo` | Common Voice Scripted Speech 27.0 - English | `common-voice-scripted-speech-27-0-englis-e4a13e08` | [link](https://mozilladatacollective.com/datasets/cmu5jplf300nwmh07iqvk9leo) | ✅ |
-| `cmu5k42ge00ojmh07dqv6wzk8` | Common Voice Scripted Speech 27.0 - Catalan | `common-voice-scripted-speech-27-0-catala-15308c4c` | [link](https://mozilladatacollective.com/datasets/cmu5k42ge00ojmh07dqv6wzk8) | ✅ |
-| `cmu5k4i0f00p2mi0771dl1mg8` | Common Voice Scripted Speech 27.0 - Kinyarwanda | `common-voice-scripted-speech-27-0-kinyar-825dfb6a` | [link](https://mozilladatacollective.com/datasets/cmu5k4i0f00p2mi0771dl1mg8) | ✅ |
-| `cmu5kitx700pemi073feoiqqu` | Common Voice Scripted Speech 27.0 - Spanish | `common-voice-scripted-speech-27-0-spanis-8d20e589` | [link](https://mozilladatacollective.com/datasets/cmu5kitx700pemi073feoiqqu) | ✅ |
-| `cmu5kj7ax00pkmi07rbrjcyvg` | Common Voice Scripted Speech 27.0 - Esperanto | `common-voice-scripted-speech-27-0-espera-965e0dc7` | [link](https://mozilladatacollective.com/datasets/cmu5kj7ax00pkmi07rbrjcyvg) | ✅ |
-| `cmu5kjjuj00pomi07klnk26oe` | Common Voice Scripted Speech 27.0 - Belarusian | `common-voice-scripted-speech-27-0-belaru-de9e2186` | [link](https://mozilladatacollective.com/datasets/cmu5kjjuj00pomi07klnk26oe) | ✅ |
-| `cmu5ktqhe00pgmh07p1xamabd` | Common Voice Scripted Speech 27.0 - German | `common-voice-scripted-speech-27-0-german-8b79e329` | [link](https://mozilladatacollective.com/datasets/cmu5ktqhe00pgmh07p1xamabd) | ✅ |
-| `cmu5kub4600pkmh078n7n5ogl` | Common Voice Scripted Speech 27.0 - French | `common-voice-scripted-speech-27-0-french-8f46bf7c` | [link](https://mozilladatacollective.com/datasets/cmu5kub4600pkmh078n7n5ogl) | ✅ |
-| `cmu5kut0d00pomh07yay2f34r` | Common Voice Scripted Speech 27.0 - Bengali | `common-voice-scripted-speech-27-0-bengal-dca36a3e` | [link](https://mozilladatacollective.com/datasets/cmu5kut0d00pomh07yay2f34r) | ✅ |
-| `cmu5lcunh00qimh078sdd5so8` | Common Voice Scripted Speech 27.0 - Chinese (China) | `common-voice-scripted-speech-27-0-chines-b098f12c` | [link](https://mozilladatacollective.com/datasets/cmu5lcunh00qimh078sdd5so8) | ✅ |
 | `cmu5ln4ay00q4mi07lzzsp8me` | Common Voice Spontaneous Speech 5.0 - Croatian | `common-voice-spontaneous-speech-5-0-croa-06b1aeee` | [link](https://mozilladatacollective.com/datasets/cmu5ln4ay00q4mi07lzzsp8me) | ✅ |
 | `cmu5lnkzp00q8mi07clz9yc7o` | Common Voice Spontaneous Speech 5.0 - Amharic | `common-voice-spontaneous-speech-5-0-amha-90e0e160` | [link](https://mozilladatacollective.com/datasets/cmu5lnkzp00q8mi07clz9yc7o) | ✅ |
 | `cmu5lreyw00qfmi0775wv14n0` | Common Voice Spontaneous Speech 5.0 - Danish | `common-voice-spontaneous-speech-5-0-dani-004b8969` | [link](https://mozilladatacollective.com/datasets/cmu5lreyw00qfmi0775wv14n0) | ✅ |
@@ -961,7 +951,6 @@ data programmatically.
 | `cmu5scm300049nq07nuhgjwmg` | Common Voice Scripted Speech 27.0 - Sindhi Bhil | `common-voice-scripted-speech-27-0-sindhi-1c13c1ad` | [link](https://mozilladatacollective.com/datasets/cmu5scm300049nq07nuhgjwmg) | ✅ |
 | `cmu5scyo5002ro107wvcfk3u9` | Common Voice Scripted Speech 27.0 - Ngomba | `common-voice-scripted-speech-27-0-ngomba-f6e6aaf9` | [link](https://mozilladatacollective.com/datasets/cmu5scyo5002ro107wvcfk3u9) | ✅ |
 | `cmu5sgdte002vo107dfvvk217` | Common Voice Scripted Speech 27.0 - Brushaski | `common-voice-scripted-speech-27-0-brusha-217a82c2` | [link](https://mozilladatacollective.com/datasets/cmu5sgdte002vo107dfvvk217) | ✅ |
-| `cmu5sgles002zo1071nphgtby` | Common Voice Scripted Speech 27.0 - Swahili | `common-voice-scripted-speech-27-0-swahil-a1aabcc5` | [link](https://mozilladatacollective.com/datasets/cmu5sgles002zo1071nphgtby) | ✅ |
 | `cmu5sjsp60039o107kdjdkbzw` | Common Voice Scripted Speech 27.0 - Bafut | `common-voice-scripted-speech-27-0-bafut-5f01b38e` | [link](https://mozilladatacollective.com/datasets/cmu5sjsp60039o107kdjdkbzw) | ✅ |
 | `cmu5sk6i9003do107ag817yqu` | Common Voice Scripted Speech 27.0 - Parkari Koli | `common-voice-scripted-speech-27-0-parkar-6f7f0192` | [link](https://mozilladatacollective.com/datasets/cmu5sk6i9003do107ag817yqu) | ✅ |
 | `cmu5snivb003mo1078bs72rsb` | Common Voice Scripted Speech 27.0 - Mungaka | `common-voice-scripted-speech-27-0-mungak-c5808edd` | [link](https://mozilladatacollective.com/datasets/cmu5snivb003mo1078bs72rsb) | ✅ |
@@ -1070,14 +1059,6 @@ data programmatically.
 | `cmu5x4wh200dio107kngvw34p` | Common Voice Scripted Speech 27.0 - Galician | `common-voice-scripted-speech-27-0-galici-37e646b8` | [link](https://mozilladatacollective.com/datasets/cmu5x4wh200dio107kngvw34p) | ✅ |
 | `cmu5x5tj000f2nq0755h8qcy5` | Common Voice Scripted Speech 27.0 - Thai | `common-voice-scripted-speech-27-0-thai-3aa1b7de` | [link](https://mozilladatacollective.com/datasets/cmu5x5tj000f2nq0755h8qcy5) | ✅ |
 | `cmu5x7cbc00dqo1071wdidlpf` | Common Voice Scripted Speech 27.0 - Tamil | `common-voice-scripted-speech-27-0-tamil-978516f9` | [link](https://mozilladatacollective.com/datasets/cmu5x7cbc00dqo1071wdidlpf) | ✅ |
-| `cmu5x7x6w00duo107puutvcvu` | Common Voice Scripted Speech 27.0 - Uyghur | `common-voice-scripted-speech-27-0-uyghur-7559efc2` | [link](https://mozilladatacollective.com/datasets/cmu5x7x6w00duo107puutvcvu) | ✅ |
-| `cmu5x8jne00f6nq07v8g558pv` | Common Voice Scripted Speech 27.0 - Luganda | `common-voice-scripted-speech-27-0-lugand-c377bd2d` | [link](https://mozilladatacollective.com/datasets/cmu5x8jne00f6nq07v8g558pv) | ✅ |
-| `cmu5x9qda00fenq07byl8rlc8` | Common Voice Scripted Speech 27.0 - Georgian | `common-voice-scripted-speech-27-0-georgi-6faf6605` | [link](https://mozilladatacollective.com/datasets/cmu5x9qda00fenq07byl8rlc8) | ✅ |
-| `cmu5xagm300dyo1075qdhf20m` | Common Voice Scripted Speech 27.0 - Italian | `common-voice-scripted-speech-27-0-italia-5ca1c1b9` | [link](https://mozilladatacollective.com/datasets/cmu5xagm300dyo1075qdhf20m) | ✅ |
-| `cmu5xazgy00finq074vaqo1b3` | Common Voice Scripted Speech 27.0 - Persian | `common-voice-scripted-speech-27-0-persia-9d86e98b` | [link](https://mozilladatacollective.com/datasets/cmu5xazgy00finq074vaqo1b3) | ✅ |
-| `cmu5xbhnf00fmnq07z9p3aa70` | Common Voice Scripted Speech 27.0 - Japanese | `common-voice-scripted-speech-27-0-japane-ea5ad4e9` | [link](https://mozilladatacollective.com/datasets/cmu5xbhnf00fmnq07z9p3aa70) | ✅ |
-| `cmu5xc07l00e6o10740qugb6a` | Common Voice Scripted Speech 27.0 - Basque | `common-voice-scripted-speech-27-0-basque-a7b9ef78` | [link](https://mozilladatacollective.com/datasets/cmu5xc07l00e6o10740qugb6a) | ✅ |
-| `cmu5xcvp800eao107zfex7alc` | Common Voice Scripted Speech 27.0 - Kabyle | `common-voice-scripted-speech-27-0-kabyle-7c23583c` | [link](https://mozilladatacollective.com/datasets/cmu5xcvp800eao107zfex7alc) | ✅ |
 | `cmu5z0n5x00fdo10709hn7u8m` | Common Voice Scripted Speech 27.0 - Mongolian | `common-voice-scripted-speech-27-0-mongol-91086060` | [link](https://mozilladatacollective.com/datasets/cmu5z0n5x00fdo10709hn7u8m) | ✅ |
 | `cmu5z0t4t00genq07z8zelxlo` | Common Voice Scripted Speech 27.0 - Albanian | `common-voice-scripted-speech-27-0-albani-8c18a355` | [link](https://mozilladatacollective.com/datasets/cmu5z0t4t00genq07z8zelxlo) | ✅ |
 | `cmu5z0yn400fho1079n6b5czp` | Common Voice Spontaneous Speech 5.0 - Basaa | `common-voice-spontaneous-speech-5-0-basa-1f6ecc42` | [link](https://mozilladatacollective.com/datasets/cmu5z0yn400fho1079n6b5czp) | ✅ |
@@ -1176,7 +1157,6 @@ data programmatically.
 | `cmuh4z6sw04opny07obm3ze3e` | English 10 Hours Medical Speech Evaluation Dataset  (Synthetic) | `english-10-hours-medical-speech-evaluati-d9997109` | [link](https://mozilladatacollective.com/datasets/cmuh4z6sw04opny07obm3ze3e) | ❌ |
 | `cmuh552z504p4ny0793z6j6a7` | BAHANA: Parallel Corpus IND-ENG-ARB  | `bahana-parallel-corpus-ind-eng-arb-42cc2e7c` | [link](https://mozilladatacollective.com/datasets/cmuh552z504p4ny0793z6j6a7) | ❌ |
 | `cmuincgum05x5ny07fl4h96f9` | IND-Magelang Traffic Signs and Facilities | `ind-magelang-traffic-signs-and-facilitie-9d3d12c8` | [link](https://mozilladatacollective.com/datasets/cmuincgum05x5ny07fl4h96f9) | ❌ |
-| `cmul9a3f008diny07cluf265u` | Common Voice Scripted Speech 27.0 - Pashto | `common-voice-scripted-speech-27-0-pashto-428b54b8` | [link](https://mozilladatacollective.com/datasets/cmul9a3f008diny07cluf265u) | ✅ |
 | `cmumoqyzh0a3knl07ktk87b36` | Rohingya Hanifi–Rohingyalish–English Lexicon | `rohingya-hanifi-rohingyalish-english-lex-9328f3cf` | [link](https://mozilladatacollective.com/datasets/cmumoqyzh0a3knl07ktk87b36) | ❌ |
 | `cmumq51mj0aacny078eindv36` | ASR Javanese-Lumajang Dialect | `asr-javanese-lumajang-dialect-ad3d9448` | [link](https://mozilladatacollective.com/datasets/cmumq51mj0aacny078eindv36) | ❌ |
 | `cmunh938900s8nv07978b0bpo` | FHIBE Downsampled | `fhibe-downsampled-3bd50b4b` | [link](https://mozilladatacollective.com/datasets/cmunh938900s8nv07978b0bpo) | ❌ |
@@ -1289,3 +1269,23 @@ for testing.
 | ID | Schema |
 |----|--------|
 | `cmiq2s3q5000fo207k9g6g7ou` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmiq2s3q5000fo207k9g6g7ou/schema.yaml) |
+| `cmu5jplf300nwmh07iqvk9leo` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5jplf300nwmh07iqvk9leo/schema.yaml) |
+| `cmu5k42ge00ojmh07dqv6wzk8` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5k42ge00ojmh07dqv6wzk8/schema.yaml) |
+| `cmu5k4i0f00p2mi0771dl1mg8` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5k4i0f00p2mi0771dl1mg8/schema.yaml) |
+| `cmu5kitx700pemi073feoiqqu` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5kitx700pemi073feoiqqu/schema.yaml) |
+| `cmu5kj7ax00pkmi07rbrjcyvg` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5kj7ax00pkmi07rbrjcyvg/schema.yaml) |
+| `cmu5kjjuj00pomi07klnk26oe` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5kjjuj00pomi07klnk26oe/schema.yaml) |
+| `cmu5ktqhe00pgmh07p1xamabd` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5ktqhe00pgmh07p1xamabd/schema.yaml) |
+| `cmu5kub4600pkmh078n7n5ogl` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5kub4600pkmh078n7n5ogl/schema.yaml) |
+| `cmu5kut0d00pomh07yay2f34r` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5kut0d00pomh07yay2f34r/schema.yaml) |
+| `cmu5lcunh00qimh078sdd5so8` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5lcunh00qimh078sdd5so8/schema.yaml) |
+| `cmu5sgles002zo1071nphgtby` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5sgles002zo1071nphgtby/schema.yaml) |
+| `cmu5x7x6w00duo107puutvcvu` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5x7x6w00duo107puutvcvu/schema.yaml) |
+| `cmu5x8jne00f6nq07v8g558pv` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5x8jne00f6nq07v8g558pv/schema.yaml) |
+| `cmu5x9qda00fenq07byl8rlc8` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5x9qda00fenq07byl8rlc8/schema.yaml) |
+| `cmu5xagm300dyo1075qdhf20m` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5xagm300dyo1075qdhf20m/schema.yaml) |
+| `cmu5xazgy00finq074vaqo1b3` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5xazgy00finq074vaqo1b3/schema.yaml) |
+| `cmu5xbhnf00fmnq07z9p3aa70` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5xbhnf00fmnq07z9p3aa70/schema.yaml) |
+| `cmu5xc07l00e6o10740qugb6a` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5xc07l00e6o10740qugb6a/schema.yaml) |
+| `cmu5xcvp800eao107zfex7alc` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmu5xcvp800eao107zfex7alc/schema.yaml) |
+| `cmul9a3f008diny07cluf265u` | [schema.yaml](https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmul9a3f008diny07cluf265u/schema.yaml) |
