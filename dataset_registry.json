@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T06:08:22.174153+00:00",
-  "total": 1260,
+  "updated_at": "2026-12-11T05:13:10.599936+00:00",
+  "total": 1240,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -5428,76 +5428,6 @@
       "slug": "common-voice-spontaneous-speech-5-0-iris-a7c940f7"
     },
     {
-      "id": "cmu5jplf300nwmh07iqvk9leo",
-      "url": "https://mozilladatacollective.com/datasets/cmu5jplf300nwmh07iqvk9leo",
-      "lastmod": "2026-09-17T13:08:37.934Z",
-      "name": "Common Voice Scripted Speech 27.0 - English",
-      "slug": "common-voice-scripted-speech-27-0-englis-e4a13e08"
-    },
-    {
-      "id": "cmu5k42ge00ojmh07dqv6wzk8",
-      "url": "https://mozilladatacollective.com/datasets/cmu5k42ge00ojmh07dqv6wzk8",
-      "lastmod": "2026-09-17T13:19:53.199Z",
-      "name": "Common Voice Scripted Speech 27.0 - Catalan",
-      "slug": "common-voice-scripted-speech-27-0-catala-15308c4c"
-    },
-    {
-      "id": "cmu5k4i0f00p2mi0771dl1mg8",
-      "url": "https://mozilladatacollective.com/datasets/cmu5k4i0f00p2mi0771dl1mg8",
-      "lastmod": "2026-09-17T13:20:13.360Z",
-      "name": "Common Voice Scripted Speech 27.0 - Kinyarwanda",
-      "slug": "common-voice-scripted-speech-27-0-kinyar-825dfb6a"
-    },
-    {
-      "id": "cmu5kitx700pemi073feoiqqu",
-      "url": "https://mozilladatacollective.com/datasets/cmu5kitx700pemi073feoiqqu",
-      "lastmod": "2026-09-17T13:31:21.979Z",
-      "name": "Common Voice Scripted Speech 27.0 - Spanish",
-      "slug": "common-voice-scripted-speech-27-0-spanis-8d20e589"
-    },
-    {
-      "id": "cmu5kj7ax00pkmi07rbrjcyvg",
-      "url": "https://mozilladatacollective.com/datasets/cmu5kj7ax00pkmi07rbrjcyvg",
-      "lastmod": "2026-09-17T13:31:39.321Z",
-      "name": "Common Voice Scripted Speech 27.0 - Esperanto",
-      "slug": "common-voice-scripted-speech-27-0-espera-965e0dc7"
-    },
-    {
-      "id": "cmu5kjjuj00pomi07klnk26oe",
-      "url": "https://mozilladatacollective.com/datasets/cmu5kjjuj00pomi07klnk26oe",
-      "lastmod": "2026-09-17T13:31:55.579Z",
-      "name": "Common Voice Scripted Speech 27.0 - Belarusian",
-      "slug": "common-voice-scripted-speech-27-0-belaru-de9e2186"
-    },
-    {
-      "id": "cmu5ktqhe00pgmh07p1xamabd",
-      "url": "https://mozilladatacollective.com/datasets/cmu5ktqhe00pgmh07p1xamabd",
-      "lastmod": "2026-09-17T13:39:50.738Z",
-      "name": "Common Voice Scripted Speech 27.0 - German",
-      "slug": "common-voice-scripted-speech-27-0-german-8b79e329"
-    },
-    {
-      "id": "cmu5kub4600pkmh078n7n5ogl",
-      "url": "https://mozilladatacollective.com/datasets/cmu5kub4600pkmh078n7n5ogl",
-      "lastmod": "2026-09-17T13:40:17.478Z",
-      "name": "Common Voice Scripted Speech 27.0 - French",
-      "slug": "common-voice-scripted-speech-27-0-french-8f46bf7c"
-    },
-    {
-      "id": "cmu5kut0d00pomh07yay2f34r",
-      "url": "https://mozilladatacollective.com/datasets/cmu5kut0d00pomh07yay2f34r",
-      "lastmod": "2026-09-17T13:40:40.669Z",
-      "name": "Common Voice Scripted Speech 27.0 - Bengali",
-      "slug": "common-voice-scripted-speech-27-0-bengal-dca36a3e"
-    },
-    {
-      "id": "cmu5lcunh00qimh078sdd5so8",
-      "url": "https://mozilladatacollective.com/datasets/cmu5lcunh00qimh078sdd5so8",
-      "lastmod": "2026-09-17T13:54:42.605Z",
-      "name": "Common Voice Scripted Speech 27.0 - Chinese (China)",
-      "slug": "common-voice-scripted-speech-27-0-chines-b098f12c"
-    },
-    {
       "id": "cmu5ln4ay00q4mi07lzzsp8me",
       "url": "https://mozilladatacollective.com/datasets/cmu5ln4ay00q4mi07lzzsp8me",
       "lastmod": "2026-09-17T14:02:41.674Z",
@@ -6597,13 +6527,6 @@
       "slug": "common-voice-scripted-speech-27-0-brusha-217a82c2"
     },
     {
-      "id": "cmu5sgles002zo1071nphgtby",
-      "url": "https://mozilladatacollective.com/datasets/cmu5sgles002zo1071nphgtby",
-      "lastmod": "2026-09-17T17:13:34.564Z",
-      "name": "Common Voice Scripted Speech 27.0 - Swahili",
-      "slug": "common-voice-scripted-speech-27-0-swahil-a1aabcc5"
-    },
-    {
       "id": "cmu5sjsp60039o107kdjdkbzw",
       "url": "https://mozilladatacollective.com/datasets/cmu5sjsp60039o107kdjdkbzw",
       "lastmod": "2026-09-17T17:16:03.979Z",
@@ -7360,62 +7283,6 @@
       "slug": "common-voice-scripted-speech-27-0-tamil-978516f9"
     },
     {
-      "id": "cmu5x7x6w00duo107puutvcvu",
-      "url": "https://mozilladatacollective.com/datasets/cmu5x7x6w00duo107puutvcvu",
-      "lastmod": "2026-09-17T19:26:48.009Z",
-      "name": "Common Voice Scripted Speech 27.0 - Uyghur",
-      "slug": "common-voice-scripted-speech-27-0-uyghur-7559efc2"
-    },
-    {
-      "id": "cmu5x8jne00f6nq07v8g558pv",
-      "url": "https://mozilladatacollective.com/datasets/cmu5x8jne00f6nq07v8g558pv",
-      "lastmod": "2026-09-17T19:27:17.114Z",
-      "name": "Common Voice Scripted Speech 27.0 - Luganda",
-      "slug": "common-voice-scripted-speech-27-0-lugand-c377bd2d"
-    },
-    {
-      "id": "cmu5x9qda00fenq07byl8rlc8",
-      "url": "https://mozilladatacollective.com/datasets/cmu5x9qda00fenq07byl8rlc8",
-      "lastmod": "2026-09-17T19:28:12.478Z",
-      "name": "Common Voice Scripted Speech 27.0 - Georgian",
-      "slug": "common-voice-scripted-speech-27-0-georgi-6faf6605"
-    },
-    {
-      "id": "cmu5xagm300dyo1075qdhf20m",
-      "url": "https://mozilladatacollective.com/datasets/cmu5xagm300dyo1075qdhf20m",
-      "lastmod": "2026-09-17T19:28:46.491Z",
-      "name": "Common Voice Scripted Speech 27.0 - Italian",
-      "slug": "common-voice-scripted-speech-27-0-italia-5ca1c1b9"
-    },
-    {
-      "id": "cmu5xazgy00finq074vaqo1b3",
-      "url": "https://mozilladatacollective.com/datasets/cmu5xazgy00finq074vaqo1b3",
-      "lastmod": "2026-09-17T19:29:10.931Z",
-      "name": "Common Voice Scripted Speech 27.0 - Persian",
-      "slug": "common-voice-scripted-speech-27-0-persia-9d86e98b"
-    },
-    {
-      "id": "cmu5xbhnf00fmnq07z9p3aa70",
-      "url": "https://mozilladatacollective.com/datasets/cmu5xbhnf00fmnq07z9p3aa70",
-      "lastmod": "2026-09-17T19:29:34.491Z",
-      "name": "Common Voice Scripted Speech 27.0 - Japanese",
-      "slug": "common-voice-scripted-speech-27-0-japane-ea5ad4e9"
-    },
-    {
-      "id": "cmu5xc07l00e6o10740qugb6a",
-      "url": "https://mozilladatacollective.com/datasets/cmu5xc07l00e6o10740qugb6a",
-      "lastmod": "2026-09-17T19:29:58.545Z",
-      "name": "Common Voice Scripted Speech 27.0 - Basque",
-      "slug": "common-voice-scripted-speech-27-0-basque-a7b9ef78"
-    },
-    {
-      "id": "cmu5xcvp800eao107zfex7alc",
-      "url": "https://mozilladatacollective.com/datasets/cmu5xcvp800eao107zfex7alc",
-      "lastmod": "2026-09-17T19:30:39.356Z",
-      "name": "Common Voice Scripted Speech 27.0 - Kabyle",
-      "slug": "common-voice-scripted-speech-27-0-kabyle-7c23583c"
-    },
-    {
       "id": "cmu5z0n5x00fdo10709hn7u8m",
       "url": "https://mozilladatacollective.com/datasets/cmu5z0n5x00fdo10709hn7u8m",
       "lastmod": "2026-09-17T20:17:07.653Z",
@@ -8100,13 +7967,6 @@
       "lastmod": "2026-09-26T17:11:24.239Z",
       "name": "IND-Magelang Traffic Signs and Facilities",
       "slug": "ind-magelang-traffic-signs-and-facilitie-9d3d12c8"
-    },
-    {
-      "id": "cmul9a3f008diny07cluf265u",
-      "url": "https://mozilladatacollective.com/datasets/cmul9a3f008diny07cluf265u",
-      "lastmod": "2026-09-28T13:00:57.420Z",
-      "name": "Common Voice Scripted Speech 27.0 - Pashto",
-      "slug": "common-voice-scripted-speech-27-0-pashto-428b54b8"
     },
     {
       "id": "cmumoqyzh0a3knl07ktk87b36",
