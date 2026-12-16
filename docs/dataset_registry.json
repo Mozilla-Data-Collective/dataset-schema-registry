@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T06:10:05.764135+00:00",
-  "total": 1270,
+  "updated_at": "2026-12-16T05:09:23.408905+00:00",
+  "total": 1268,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -4511,13 +4511,6 @@
       "slug": "southeast-asian-hokkien-tts-dataset-616f92bb"
     },
     {
-      "id": "cmt7lzezp002qns07ya5txwrx",
-      "url": "https://mozilladatacollective.com/datasets/cmt7lzezp002qns07ya5txwrx",
-      "lastmod": "2026-08-24T19:16:23.664Z",
-      "name": "🚧 Moroccan Arabic ASR dataset (180h) 🚧",
-      "slug": "moroccan-arabic-asr-dataset-180h-4c950664"
-    },
-    {
       "id": "cmt7lzpkp002uns07r684h2qa",
       "url": "https://mozilladatacollective.com/datasets/cmt7lzpkp002uns07r684h2qa",
       "lastmod": "2026-08-24T19:08:19.129Z",
@@ -6147,13 +6140,6 @@
       "lastmod": "2026-11-27T12:44:43.446Z",
       "name": "🚧 Saraiki Read-Speech TTS — Dialect-balanced (29.9 h, 6 voices) 🚧",
       "slug": "saraiki-read-speech-tts-dialect-balanced-f0aaacde"
-    },
-    {
-      "id": "cmx92disi03y408mhubd20kcg",
-      "url": "https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg",
-      "lastmod": "2026-12-04T14:13:32.898Z",
-      "name": "Libras Healthcare Corpus (Brazilian Sign Language)",
-      "slug": "libras-healthcare-corpus-brazilian-sign-3c21d60f"
     },
     {
       "id": "cmxdcorwk004507o3c4850if4",
