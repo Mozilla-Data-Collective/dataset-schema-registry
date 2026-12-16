@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-15  
-**Total datasets in sitemap:** 1270  
+**Last updated:** 2026-12-16  
+**Total datasets in sitemap:** 1268  
 **Schemas registered:** 44 ✅  
-**Schemas missing:** 1226 ❌  
+**Schemas missing:** 1224 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -663,7 +663,6 @@ data programmatically.
 | `cmt6ft8jp02vanz075sg7xm0m` | Indonesian-Spanish Learner Corpus | `indonesian-spanish-learner-corpus-bb47c605` | [link](https://mozilladatacollective.com/datasets/cmt6ft8jp02vanz075sg7xm0m) | ❌ |
 | `cmt7e4pfp004nnz08j3shtpcx` | Free Form Sheng (Swahili-English Code-Switching) Speech in the Mobile Money Domain | `free-form-sheng-swahili-english-code-swi-1bdfd267` | [link](https://mozilladatacollective.com/datasets/cmt7e4pfp004nnz08j3shtpcx) | ❌ |
 | `cmt7ly2jb002mns07yuplkfbk` | 🚧 Southeast Asian Hokkien TTS dataset 🚧 | `southeast-asian-hokkien-tts-dataset-616f92bb` | [link](https://mozilladatacollective.com/datasets/cmt7ly2jb002mns07yuplkfbk) | ❌ |
-| `cmt7lzezp002qns07ya5txwrx` | 🚧 Moroccan Arabic ASR dataset (180h) 🚧 | `moroccan-arabic-asr-dataset-180h-4c950664` | [link](https://mozilladatacollective.com/datasets/cmt7lzezp002qns07ya5txwrx) | ❌ |
 | `cmt7lzpkp002uns07r684h2qa` | 🚧 Southeast Asian Malay TTS dataset 🚧 | `southeast-asian-malay-tts-dataset-f1f764b2` | [link](https://mozilladatacollective.com/datasets/cmt7lzpkp002uns07r684h2qa) | ❌ |
 | `cmt7m01xd002cnq07pn27wsfw` | 🚧 Southeast Asian Cantonese TTS dataset 🚧 | `southeast-asian-cantonese-tts-dataset-e12e7d91` | [link](https://mozilladatacollective.com/datasets/cmt7m01xd002cnq07pn27wsfw) | ❌ |
 | `cmt7m0goz002yns07tbz09iht` |  🚧 Southeast Asian Tamil TTS Dataset 🚧 | `southeast-asian-tamil-tts-dataset-d0232883` | [link](https://mozilladatacollective.com/datasets/cmt7m0goz002yns07tbz09iht) | ❌ |
@@ -897,7 +896,6 @@ data programmatically.
 | `cmwyz3u5600sz07nxtoqfo7p2` | 🚧 Saraiki Read-Speech TTS — Single voice (Speaker-08) (23.1 h, 1 voice) 🚧 | `saraiki-read-speech-tts-single-voice-spe-7adb3612` | [link](https://mozilladatacollective.com/datasets/cmwyz3u5600sz07nxtoqfo7p2) | ❌ |
 | `cmwyz3y3d00u107lbz9xtctxv` | 🚧 Saraiki Read-Speech TTS — Starter (7.8 h, 2 voices) 🚧 | `saraiki-read-speech-tts-starter-7-8-h-2-9e1cd97e` | [link](https://mozilladatacollective.com/datasets/cmwyz3y3d00u107lbz9xtctxv) | ❌ |
 | `cmwyz42fz00t107nxvxmcjf35` | 🚧 Saraiki Read-Speech TTS — Dialect-balanced (29.9 h, 6 voices) 🚧 | `saraiki-read-speech-tts-dialect-balanced-f0aaacde` | [link](https://mozilladatacollective.com/datasets/cmwyz42fz00t107nxvxmcjf35) | ❌ |
-| `cmx92disi03y408mhubd20kcg` | Libras Healthcare Corpus (Brazilian Sign Language) | `libras-healthcare-corpus-brazilian-sign-3c21d60f` | [link](https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg) | ❌ |
 | `cmxdcorwk004507o3c4850if4` | Moroccan Arabic (Darija) Conversational Speech, 100 hours, transcribed | `moroccan-arabic-darija-conversational-sp-b0545ee0` | [link](https://mozilladatacollective.com/datasets/cmxdcorwk004507o3c4850if4) | ❌ |
 | `cmxdobyew008907mk6e7iy6jw` | UK Sort Codes - ASR Evaluation | `uk-sort-codes-asr-evaluation-0ac91f89` | [link](https://mozilladatacollective.com/datasets/cmxdobyew008907mk6e7iy6jw) | ❌ |
 | `cmxgctqab021i06mnu2oeaf9r` | AVES (Asymmetric Visual Elicitation of Stereotypes) | `aves-asymmetric-visual-elicitation-of-st-51ca8377` | [link](https://mozilladatacollective.com/datasets/cmxgctqab021i06mnu2oeaf9r) | ❌ |

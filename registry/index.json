@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-15T06:10:24.317177+00:00",
+  "generated_at": "2026-12-16T05:09:36.660204+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1270,
+    "listed_datasets": 1268,
     "with_schema": 44,
-    "without_schema": 1226,
+    "without_schema": 1224,
     "schemas_total": 420,
     "unlisted_schemas": 376
   },
@@ -7107,17 +7107,6 @@
       "schema_url": null
     },
     {
-      "id": "cmt7lzezp002qns07ya5txwrx",
-      "has_schema": false,
-      "listed": true,
-      "name": "🚧 Moroccan Arabic ASR dataset (180h) 🚧",
-      "slug": "moroccan-arabic-asr-dataset-180h-4c950664",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmt7lzezp002qns07ya5txwrx",
-      "lastmod": "2026-08-24T19:16:23.664Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
       "id": "cmt7lzpkp002uns07r684h2qa",
       "has_schema": false,
       "listed": true,
@@ -13802,17 +13791,6 @@
       "slug": "saraiki-read-speech-tts-dialect-balanced-f0aaacde",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmwyz42fz00t107nxvxmcjf35",
       "lastmod": "2026-11-27T12:44:43.446Z",
-      "schema_path": null,
-      "schema_url": null
-    },
-    {
-      "id": "cmx92disi03y408mhubd20kcg",
-      "has_schema": false,
-      "listed": true,
-      "name": "Libras Healthcare Corpus (Brazilian Sign Language)",
-      "slug": "libras-healthcare-corpus-brazilian-sign-3c21d60f",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmx92disi03y408mhubd20kcg",
-      "lastmod": "2026-12-04T14:13:32.898Z",
       "schema_path": null,
       "schema_url": null
     },
