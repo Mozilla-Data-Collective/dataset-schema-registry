@@ -1,14 +1,14 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-16T05:09:36.660204+00:00",
+  "generated_at": "2026-12-17T05:09:27.572153+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1268,
-    "with_schema": 44,
+    "listed_datasets": 1267,
+    "with_schema": 43,
     "without_schema": 1224,
     "schemas_total": 420,
-    "unlisted_schemas": 376
+    "unlisted_schemas": 377
   },
   "datasets": [
     {
@@ -6350,11 +6350,11 @@
     {
       "id": "cmrtehynr008qmm07wfw4q0ec",
       "has_schema": true,
-      "listed": true,
-      "name": "Hazargi Corpus for Speech Recognition",
-      "slug": "hazargi-corpus-for-speech-recognition-62461a7a",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmrtehynr008qmm07wfw4q0ec",
-      "lastmod": "2026-11-24T13:26:01.529Z",
+      "listed": false,
+      "name": null,
+      "slug": null,
+      "dataset_url": null,
+      "lastmod": null,
       "schema_path": "registry/cmrtehynr008qmm07wfw4q0ec/schema.yaml",
       "schema_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmrtehynr008qmm07wfw4q0ec/schema.yaml"
     },
