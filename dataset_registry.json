@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T06:05:41.569088+00:00",
-  "total": 1268,
+  "updated_at": "2026-12-17T05:09:15.690984+00:00",
+  "total": 1267,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -4026,13 +4026,6 @@
       "lastmod": "2026-07-20T15:18:55.752Z",
       "name": "Adjuntos Solicitudes Información — Nuevo León",
       "slug": "adjuntos-solicitudes-informaci-n-nuevo-l-77eadde5"
-    },
-    {
-      "id": "cmrtehynr008qmm07wfw4q0ec",
-      "url": "https://mozilladatacollective.com/datasets/cmrtehynr008qmm07wfw4q0ec",
-      "lastmod": "2026-11-24T13:26:01.529Z",
-      "name": "Hazargi Corpus for Speech Recognition",
-      "slug": "hazargi-corpus-for-speech-recognition-62461a7a"
     },
     {
       "id": "cmrumhinj0001md07y3huuhs5",
