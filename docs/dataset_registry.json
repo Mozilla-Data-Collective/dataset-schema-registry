@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T06:06:46.775036+00:00",
-  "total": 1267,
+  "updated_at": "2026-12-18T05:09:19.396409+00:00",
+  "total": 1266,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -57,13 +57,6 @@
       "lastmod": "2026-01-08T19:09:29.704Z",
       "name": "Dimitar 1.0",
       "slug": "dimitar-1-0-7e962aa3"
-    },
-    {
-      "id": "cmhqr666h009gmn07fpp0egby",
-      "url": "https://mozilladatacollective.com/datasets/cmhqr666h009gmn07fpp0egby",
-      "lastmod": "2026-01-08T19:09:29.704Z",
-      "name": "Speech Corpus of Armenian Question-Answer Dialogues",
-      "slug": "speech-corpus-of-armenian-question-answe-8f1f9bf8"
     },
     {
       "id": "cmhrlxa1100h3mn07l6tpvqwz",
