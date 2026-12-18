@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-17T05:09:27.572153+00:00",
+  "generated_at": "2026-12-18T05:09:40.079702+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1267,
+    "listed_datasets": 1266,
     "with_schema": 43,
-    "without_schema": 1224,
+    "without_schema": 1223,
     "schemas_total": 420,
     "unlisted_schemas": 377
   },
@@ -98,17 +98,6 @@
       "lastmod": "2026-01-08T19:09:29.704Z",
       "schema_path": "registry/cmhpahaib00d8mk07ely2m8wh/schema.yaml",
       "schema_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry/cmhpahaib00d8mk07ely2m8wh/schema.yaml"
-    },
-    {
-      "id": "cmhqr666h009gmn07fpp0egby",
-      "has_schema": false,
-      "listed": true,
-      "name": "Speech Corpus of Armenian Question-Answer Dialogues",
-      "slug": "speech-corpus-of-armenian-question-answe-8f1f9bf8",
-      "dataset_url": "https://mozilladatacollective.com/datasets/cmhqr666h009gmn07fpp0egby",
-      "lastmod": "2026-01-08T19:09:29.704Z",
-      "schema_path": null,
-      "schema_url": null
     },
     {
       "id": "cmhrlxa1100h3mn07l6tpvqwz",

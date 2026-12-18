@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-17  
-**Total datasets in sitemap:** 1267  
+**Last updated:** 2026-12-18  
+**Total datasets in sitemap:** 1266  
 **Schemas registered:** 43 ✅  
-**Schemas missing:** 1224 ❌  
+**Schemas missing:** 1223 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -27,7 +27,6 @@ data programmatically.
 | `cmhp3uclf00ammk07nnd1m0bj` | Saraiki Quarterly Magazine Wasson Wehray Corpus | `saraiki-quarterly-magazine-wasson-wehray-cf997cbd` | [link](https://mozilladatacollective.com/datasets/cmhp3uclf00ammk07nnd1m0bj) | ❌ |
 | `cmhp42gmu00aumk07w7k22tbp` | Punjabi Literature Corpus | `punjabi-literature-corpus-57dd3461` | [link](https://mozilladatacollective.com/datasets/cmhp42gmu00aumk07w7k22tbp) | ❌ |
 | `cmhpahaib00d8mk07ely2m8wh` | Dimitar 1.0 | `dimitar-1-0-7e962aa3` | [link](https://mozilladatacollective.com/datasets/cmhpahaib00d8mk07ely2m8wh) | ✅ |
-| `cmhqr666h009gmn07fpp0egby` | Speech Corpus of Armenian Question-Answer Dialogues | `speech-corpus-of-armenian-question-answe-8f1f9bf8` | [link](https://mozilladatacollective.com/datasets/cmhqr666h009gmn07fpp0egby) | ❌ |
 | `cmhrlxa1100h3mn07l6tpvqwz` | Mediamen Punjabi Literature Corpus | `mediamen-punjabi-literature-corpus-376bd5bd` | [link](https://mozilladatacollective.com/datasets/cmhrlxa1100h3mn07l6tpvqwz) | ❌ |
 | `cmhruaw9j00llkx07uxgm81a7` | Tamir Sindhi News Corpus | `tamir-sindhi-news-corpus-131764b5` | [link](https://mozilladatacollective.com/datasets/cmhruaw9j00llkx07uxgm81a7) | ❌ |
 | `cmhrus0ty00lpkx07slh9mqez` | Jazab Sindhi Newspaper Corpus | `jazab-sindhi-newspaper-corpus-0963d9c2` | [link](https://mozilladatacollective.com/datasets/cmhrus0ty00lpkx07slh9mqez) | ❌ |
