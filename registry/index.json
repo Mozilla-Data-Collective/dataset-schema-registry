@@ -1,12 +1,12 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-18T05:09:40.079702+00:00",
+  "generated_at": "2026-12-23T05:10:31.889956+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
-    "listed_datasets": 1266,
+    "listed_datasets": 1268,
     "with_schema": 43,
-    "without_schema": 1223,
+    "without_schema": 1225,
     "schemas_total": 420,
     "unlisted_schemas": 377
   },
@@ -18081,6 +18081,28 @@
       "slug": "common-voice-scripted-speech-28-0-french-dace965c",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmxnx2e4900g107o0qec27lcb",
       "lastmod": "2026-12-14T23:41:28.185Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxyy5pk400dk07nwlp9xkahs",
+      "has_schema": false,
+      "listed": true,
+      "name": "Speech Corpus of Armenian Question-Answer Dialogues",
+      "slug": "speech-corpus-of-armenian-question-answe-28f8feda",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxyy5pk400dk07nwlp9xkahs",
+      "lastmod": "2026-12-22T16:57:30.532Z",
+      "schema_path": null,
+      "schema_url": null
+    },
+    {
+      "id": "cmxz1znd200ez06nvy3jhrni8",
+      "has_schema": false,
+      "listed": true,
+      "name": "🚧 Swahili-English Code-Switching Speech (WhatsApp voice notes), 10 h (in production)",
+      "slug": "swahili-english-code-switching-speech-wh-088b136c",
+      "dataset_url": "https://mozilladatacollective.com/datasets/cmxz1znd200ez06nvy3jhrni8",
+      "lastmod": "2026-12-23T00:45:32.547Z",
       "schema_path": null,
       "schema_url": null
     }

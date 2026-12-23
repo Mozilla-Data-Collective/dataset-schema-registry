@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-18  
-**Total datasets in sitemap:** 1266  
+**Last updated:** 2026-12-23  
+**Total datasets in sitemap:** 1268  
 **Schemas registered:** 43 ✅  
-**Schemas missing:** 1223 ❌  
+**Schemas missing:** 1225 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -1285,6 +1285,8 @@ data programmatically.
 | `cmxnx1u2v00i106mn88sxjgwf` | Common Voice Scripted Speech 28.0 - German | `common-voice-scripted-speech-28-0-german-5f2789a5` | [link](https://mozilladatacollective.com/datasets/cmxnx1u2v00i106mn88sxjgwf) | ❌ |
 | `cmxnx240r00fz07o01edfcqie` | Common Voice Scripted Speech 28.0 - Kinyarwanda | `common-voice-scripted-speech-28-0-kinyar-2842d766` | [link](https://mozilladatacollective.com/datasets/cmxnx240r00fz07o01edfcqie) | ❌ |
 | `cmxnx2e4900g107o0qec27lcb` | Common Voice Scripted Speech 28.0 - French | `common-voice-scripted-speech-28-0-french-dace965c` | [link](https://mozilladatacollective.com/datasets/cmxnx2e4900g107o0qec27lcb) | ❌ |
+| `cmxyy5pk400dk07nwlp9xkahs` | Speech Corpus of Armenian Question-Answer Dialogues | `speech-corpus-of-armenian-question-answe-28f8feda` | [link](https://mozilladatacollective.com/datasets/cmxyy5pk400dk07nwlp9xkahs) | ❌ |
+| `cmxz1znd200ez06nvy3jhrni8` | 🚧 Swahili-English Code-Switching Speech (WhatsApp voice notes), 10 h (in production) | `swahili-english-code-switching-speech-wh-088b136c` | [link](https://mozilladatacollective.com/datasets/cmxz1znd200ez06nvy3jhrni8) | ❌ |
 
 ## Schemas without a platform dataset
 
