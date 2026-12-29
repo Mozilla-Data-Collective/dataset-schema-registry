@@ -12,10 +12,10 @@ data programmatically.
     `registry/<dataset_id>/schema.yaml` file.  See the
     [Home](index.md) for details.
 
-**Last updated:** 2026-12-23  
-**Total datasets in sitemap:** 1268  
+**Last updated:** 2026-12-29  
+**Total datasets in sitemap:** 1271  
 **Schemas registered:** 43 ✅  
-**Schemas missing:** 1225 ❌  
+**Schemas missing:** 1228 ❌  
 
 | ID | Name | Slug | Dataset page | Schema registered |
 |----|------|------|-------------|:-----------------:|
@@ -1287,6 +1287,9 @@ data programmatically.
 | `cmxnx2e4900g107o0qec27lcb` | Common Voice Scripted Speech 28.0 - French | `common-voice-scripted-speech-28-0-french-dace965c` | [link](https://mozilladatacollective.com/datasets/cmxnx2e4900g107o0qec27lcb) | ❌ |
 | `cmxyy5pk400dk07nwlp9xkahs` | Speech Corpus of Armenian Question-Answer Dialogues | `speech-corpus-of-armenian-question-answe-28f8feda` | [link](https://mozilladatacollective.com/datasets/cmxyy5pk400dk07nwlp9xkahs) | ❌ |
 | `cmxz1znd200ez06nvy3jhrni8` | 🚧 Swahili-English Code-Switching Speech (WhatsApp voice notes), 10 h (in production) | `swahili-english-code-switching-speech-wh-088b136c` | [link](https://mozilladatacollective.com/datasets/cmxz1znd200ez06nvy3jhrni8) | ❌ |
+| `cmy7lyqmu02b706npidvcfwzm` | Made-up English voices | `made-up-english-voices-47ad4cbd` | [link](https://mozilladatacollective.com/datasets/cmy7lyqmu02b706npidvcfwzm) | ❌ |
+| `cmy7m7fa102bj06npwwwtwwto` | 🚧 AI on the Frontline: Evaluating Large Language Models in Real-World Conflict Resolution 🚧 | `ai-on-the-frontline-evaluating-large-lan-ffd0e268` | [link](https://mozilladatacollective.com/datasets/cmy7m7fa102bj06npwwwtwwto) | ❌ |
+| `cmy7m7l3h02f906nx0swcjjlo` | 🚧 Improving AI Conflict Resolution Capacities: A Prompts-Based Evaluation 🚧 | `improving-ai-conflict-resolution-capacit-a1c57a9a` | [link](https://mozilladatacollective.com/datasets/cmy7m7l3h02f906nx0swcjjlo) | ❌ |
 
 ## Schemas without a platform dataset
 
