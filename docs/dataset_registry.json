@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T06:08:37.916513+00:00",
-  "total": 1268,
+  "updated_at": "2026-12-29T05:14:37.777660+00:00",
+  "total": 1271,
   "datasets": [
     {
       "id": "cmfzu8u8wa555eq8onrk334h4",
@@ -8877,6 +8877,27 @@
       "lastmod": "2026-12-23T00:45:32.547Z",
       "name": "🚧 Swahili-English Code-Switching Speech (WhatsApp voice notes), 10 h (in production)",
       "slug": "swahili-english-code-switching-speech-wh-088b136c"
+    },
+    {
+      "id": "cmy7lyqmu02b706npidvcfwzm",
+      "url": "https://mozilladatacollective.com/datasets/cmy7lyqmu02b706npidvcfwzm",
+      "lastmod": "2026-12-28T18:26:05.526Z",
+      "name": "Made-up English voices",
+      "slug": "made-up-english-voices-47ad4cbd"
+    },
+    {
+      "id": "cmy7m7fa102bj06npwwwtwwto",
+      "url": "https://mozilladatacollective.com/datasets/cmy7m7fa102bj06npwwwtwwto",
+      "lastmod": "2026-12-28T18:32:50.713Z",
+      "name": "🚧 AI on the Frontline: Evaluating Large Language Models in Real-World Conflict Resolution 🚧",
+      "slug": "ai-on-the-frontline-evaluating-large-lan-ffd0e268"
+    },
+    {
+      "id": "cmy7m7l3h02f906nx0swcjjlo",
+      "url": "https://mozilladatacollective.com/datasets/cmy7m7l3h02f906nx0swcjjlo",
+      "lastmod": "2026-12-28T18:32:58.253Z",
+      "name": "🚧 Improving AI Conflict Resolution Capacities: A Prompts-Based Evaluation 🚧",
+      "slug": "improving-ai-conflict-resolution-capacit-a1c57a9a"
     }
   ]
 }
