@@ -1,6 +1,6 @@
 {
   "index_schema_version": 1,
-  "generated_at": "2026-12-29T05:14:55.075970+00:00",
+  "generated_at": "2027-01-01T05:10:26.328357+00:00",
   "repository": "Mozilla-Data-Collective/dataset-schema-registry",
   "raw_base_url": "https://raw.githubusercontent.com/Mozilla-Data-Collective/dataset-schema-registry/main/registry",
   "counts": {
@@ -12786,10 +12786,10 @@
       "id": "cmuppz5bm01s5mg067qo2b8x3",
       "has_schema": false,
       "listed": true,
-      "name": "🚧 Hitch Hiker 'Mirror Suit' Robotics Data 🚧",
-      "slug": "hitch-hiker-mirror-suit-robotics-data-cacff88f",
+      "name": "Hitch Hiker 'Mirror Suit' Robotics Data",
+      "slug": "hitch-hiker-mirror-suit-robotics-data-41f7c71c",
       "dataset_url": "https://mozilladatacollective.com/datasets/cmuppz5bm01s5mg067qo2b8x3",
-      "lastmod": "2026-11-01T12:45:32.597Z",
+      "lastmod": "2026-12-31T22:12:35.478Z",
       "schema_path": null,
       "schema_url": null
     },
